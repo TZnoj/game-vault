@@ -180,6 +180,8 @@ export async function enrichSingleGame(gameId: number, forceRatings = false) {
 
   if (!game) return;
 
+  const gameTitle = game.title;
+
   const override = game.metadataOverride;
 
   const igdbSearchName = getSearchName({
@@ -197,16 +199,23 @@ export async function enrichSingleGame(gameId: number, forceRatings = false) {
     override: override?.hltbName,
   });
 
-  async function independently<T>(provider: string, work: Promise<T>): Promise<T | null> {
-    try {
-      const result = await work;
-      if (result == null) console.warn(`[${provider}] No result for ${game.title}`);
-      return result;
-    } catch (error) {
-      console.warn(`[${provider}] Failed for ${game.title}`, error);
-      return null;
+  async function independently<T>(
+  provider: string,
+  work: Promise<T>
+): Promise<T | null> {
+  try {
+    const result = await work;
+
+    if (result == null) {
+      console.warn(`[${provider}] No result for ${gameTitle}`);
     }
+
+    return result;
+  } catch (error) {
+    console.warn(`[${provider}] Failed for ${gameTitle}`, error);
+    return null;
   }
+}
 
   const [rawgData, hltbData, igdbCoverUrl] = await Promise.all([
     independently("RAWG / Metacritic", getRawgData(rawgSearchName)),

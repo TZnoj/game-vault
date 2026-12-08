@@ -322,6 +322,57 @@ export async function fetchIgdbRatings(
     }
   }
 
+
+  // METHOD 1B: Match using the IGDB slug.
+
+  const slug = title
+    .normalize("NFKD")
+    .replace(/\p{M}/gu, "")
+    .toLowerCase()
+    .replace(/['’]/g, "")
+    .replace(/[^a-z0-9]+/g, "-")
+    .replace(/^-+|-+$/g, "");
+
+  if (slug) {
+    const slugMatches = await igdbRequest<IgdbRating>(
+      "games",
+      `fields ${FIELDS};
+      where slug = "${escapeQuery(slug)}";
+      limit 10;`,
+    );
+
+    if (slugMatches.length === 1) {
+      const game = slugMatches[0];
+
+      const sameCover =
+        coverId != null &&
+        game.cover?.image_id === coverId;
+
+      const sameTitle = titleMatches(game, titles);
+
+      if (
+        sameTitle &&
+        (sameCover || yearMatches(game, expectedYear))
+      ) {
+        return matched(
+          title,
+          game,
+          "MATCHED BY SLUG",
+        );
+      }
+
+      console.log("[SLUG VALIDATION FAILED]", {
+        requestedTitle: title,
+        matchedTitle: game.name,
+        expectedYear,
+        actualYear: getIgdbYear(game),
+        expectedCover: coverId,
+        actualCover: game.cover?.image_id,
+      });
+    }
+  }
+
+
   // METHOD 2: Search original and normalized titles.
 
   const searchTerms = [

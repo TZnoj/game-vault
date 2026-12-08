@@ -170,7 +170,7 @@ async function getSafeSlug(slug: string | null | undefined, currentGameId: numbe
   return slug;
 }
 
-export async function enrichSingleGame(gameId: number) {
+export async function enrichSingleGame(gameId: number, forceRatings = false) {
   const game = await prisma.game.findUnique({
     where: { id: gameId },
     include: {
@@ -197,12 +197,23 @@ export async function enrichSingleGame(gameId: number) {
     override: override?.hltbName,
   });
 
+  async function independently<T>(provider: string, work: Promise<T>): Promise<T | null> {
+    try {
+      const result = await work;
+      if (result == null) console.warn(`[${provider}] No result for ${game.title}`);
+      return result;
+    } catch (error) {
+      console.warn(`[${provider}] Failed for ${game.title}`, error);
+      return null;
+    }
+  }
+
   const [rawgData, hltbData, igdbCoverUrl] = await Promise.all([
-    getRawgData(rawgSearchName),
-    getHltbData(hltbSearchName),
+    independently("RAWG / Metacritic", getRawgData(rawgSearchName)),
+    independently("HLTB", getHltbData(hltbSearchName)),
     override?.coverArtUrl
       ? Promise.resolve(override.coverArtUrl)
-      : getIgdbCoverUrl(igdbSearchName),
+      : independently("IGDB cover", getIgdbCoverUrl(igdbSearchName)),
   ]);
 
   const rawgId =
@@ -277,8 +288,22 @@ export async function enrichSingleGame(gameId: number) {
         null
       : game.hltbCompletionist;
 
-  const shouldCheckRatings = !game.igdbRatingsCheckedAt || Date.now() - game.igdbRatingsCheckedAt.getTime() >= IGDB_REFRESH_MS;
-  const ratings = shouldCheckRatings ? await fetchIgdbRatings(igdbSearchName).then(result => ({ ...result, igdbRatingsCheckedAt: new Date() })).catch(error => { console.warn(`IGDB ratings failed for ${game.title}`, error); return {}; }) : {};
+  const shouldCheckRatings = forceRatings || !game.igdbRatingsCheckedAt || Date.now() - game.igdbRatingsCheckedAt.getTime() >= IGDB_REFRESH_MS;
+  const fetchedRatings = shouldCheckRatings
+    ? await independently("IGDB ratings", fetchIgdbRatings(igdbSearchName, {
+        coverArtUrl: safeCoverArtUrl,
+        releaseDate: game.releaseDate ?? manualReleaseDate,
+        originalTitle: game.title,
+        manualOverride: Boolean(override?.igdbName?.trim()),
+      }))
+    : null;
+  const ratings = fetchedRatings ? {
+    igdbCriticScore: fetchedRatings.igdbCriticScore ?? game.igdbCriticScore,
+    igdbCriticCount: fetchedRatings.igdbCriticScore != null ? fetchedRatings.igdbCriticCount : game.igdbCriticCount,
+    igdbCommunityScore: fetchedRatings.igdbCommunityScore ?? game.igdbCommunityScore,
+    igdbCommunityCount: fetchedRatings.igdbCommunityScore != null ? fetchedRatings.igdbCommunityCount : game.igdbCommunityCount,
+    igdbRatingsCheckedAt: new Date(),
+  } : {};
 
   await prisma.game.update({
     where: { id: game.id },

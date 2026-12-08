@@ -2,6 +2,7 @@
 
 import { useEffect, useMemo, useState } from "react";
 import Link from "next/link";
+import { getCriticRating } from "@/lib/externalRatings";
 import { RatingBadge } from "@/components/RatingBadge";
 import { StatusBadge } from "@/components/StatusBadge";
 import { GameCover } from "@/components/ui/GameCover";
@@ -32,6 +33,10 @@ type GameLibraryItem = {
     developer?: string | null;
     publisher?: string | null;
     metacriticScore: number | null;
+    igdbCriticScore: number | null;
+    igdbCriticCount: number | null;
+    igdbCommunityScore: number | null;
+    igdbCommunityCount: number | null;
     isEndless: boolean;
     franchise: {
       id: number;
@@ -719,6 +724,7 @@ function GameCard({ userGame }: { userGame: GameLibraryItem }) {
 
   const latestReview = userGame.reviews[0];
   const genres = getGenres(userGame);
+  const externalRating = getCriticRating(userGame.game);
 
   const isCompleted = userGame.status === "COMPLETED";
   const canShowDetailedRatings = isCompleted && latestReview;
@@ -829,8 +835,8 @@ function GameCard({ userGame }: { userGame: GameLibraryItem }) {
                   </div>
                 </div>
                 <InfoBox
-                  label="Metacritic Rating"
-                  value={userGame.game.metacriticScore ?? "N/A"}
+                  label={externalRating?.source ?? "External Rating"}
+                  value={externalRating ? `${Math.round(externalRating.score)}/100` : "N/A"}
                 />
               </>
             )}

@@ -2,6 +2,7 @@ import Image from "next/image";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import { prisma } from "@/lib/prisma";
+import { getCriticRating } from "@/lib/externalRatings";
 import { RatingBadge } from "@/components/RatingBadge";
 import { GameRecommendations } from "@/components/recommendations/GameRecommendations";
 import { getIsAdmin } from "@/lib/adminAuth";
@@ -84,6 +85,7 @@ export default async function GamePage({ params }: PageProps) {
   });
 
   if (!game) notFound();
+  const externalRating = getCriticRating(game);
 
   const typedGame = game as typeof game & {
     gameGenres: GenreRecord[];
@@ -286,11 +288,11 @@ export default async function GamePage({ params }: PageProps) {
                   value={formatHours(game.hltbMain)}
                 />
                 <InfoCard
-                  label="Metacritic"
+                  label={externalRating?.source ?? "External Rating"}
                   value={
-                    game.metacriticScore == null || game.metacriticScore < 0
-                      ? "N/A"
-                      : `${game.metacriticScore}/100`
+                    externalRating
+                      ? `${Math.round(externalRating.score)}/100`
+                      : "N/A"
                   }
                 />
                 <InfoCard

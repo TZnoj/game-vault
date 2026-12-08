@@ -1,3 +1,4 @@
+import { getCriticRating } from "@/lib/externalRatings";
 import Image from "next/image";
 import Link from "next/link";
 import { prisma } from "@/lib/prisma";
@@ -27,6 +28,11 @@ type MissingInfoGame = {
   coverArtUrl: string | null;
   hltbMain: number | null;
   metacriticScore: number | null;
+  igdbCriticScore: number | null;
+  igdbCriticCount: number | null;
+  igdbCommunityScore: number | null;
+  igdbCommunityCount: number | null;
+
   isEndless: boolean;
   franchise: {
     name: string;
@@ -76,7 +82,7 @@ export default async function MissingInfoPage() {
 
       if (!game.coverArtUrl) missing.push("Cover");
       if (game.hltbMain == null) missing.push("HLTB");
-      if (game.metacriticScore == null) missing.push("Metacritic");
+      if (!getCriticRating(game)) missing.push("Critic Score");
       if (!userGame?.platform) missing.push("Platform");
       if (game.gameGenres.length === 0) missing.push("Genre");
       if (!game.franchise) missing.push("Franchise");

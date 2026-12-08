@@ -305,6 +305,14 @@ export default async function GamePage({ params }: PageProps) {
                   label="Overall Rating"
                   value={<RatingBadge rating={review?.overallRating} compact />}
                 />
+                <InfoCard
+                  label="IGDB Critics"
+                  value={formatIgdbRating(game.igdbCriticScore, game.igdbCriticCount)}
+                />
+                <InfoCard
+                  label="IGDB Community"
+                  value={formatIgdbRating(game.igdbCommunityScore, game.igdbCommunityCount)}
+                />
               </div>
             </section>
 
@@ -441,6 +449,21 @@ function SectionHeading({
         <p className="mt-1 text-sm text-zinc-400">{description}</p>
       )}
     </div>
+  );
+}
+
+function formatIgdbRating(score: number | null | undefined, count: number | null | undefined) {
+  if (score == null || !Number.isFinite(score) || score < 0 || score > 100) return "N/A";
+
+  return (
+    <>
+      {Math.round(score)}/100
+      {count != null && count > 0 && (
+        <span className="mt-1 block text-xs font-normal text-zinc-400">
+          {count} {count === 1 ? "rating" : "ratings"}
+        </span>
+      )}
+    </>
   );
 }
 

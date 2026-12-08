@@ -1,250 +1,224 @@
+import { IGDB_REFRESH_MS } from "@/lib/igdbRatings";
 import { NextResponse } from "next/server";
 import { prisma } from "@/lib/prisma";
 import { enrichSingleGame } from "@/lib/enrichGame";
 
-export const runtime = "nodejs";
-export const dynamic = "force-dynamic";
-export const maxDuration = 60;
+const GAMES_PER_RUN = 350;
 
-const GAMES_PER_RUN = 12;
-const SUCCESS_COOLDOWN_DAYS = 30;
-const FAILED_COOLDOWN_HOURS = 24;
+type BeforeAfterSnapshot = {
+  coverArtUrl: string | null;
+  metacriticScore: number | null;
+  igdbCriticScore: number | null;
+  igdbCriticCount: number | null;
+  igdbCommunityScore: number | null;
+  igdbCommunityCount: number | null;
+
+  hltbMain: number | null;
+  hltbMainExtra: number | null;
+  hltbCompletionist: number | null;
+  releaseDate: Date | null;
+};
+
+
 
 export async function GET(request: Request) {
-  const startedAt = new Date();
-  const cronSecret = process.env.CRON_SECRET;
+  const authHeader = request.headers.get("authorization");
 
-  if (!cronSecret) {
-    console.error("[nightly-enrich] CRON_SECRET is not configured");
-    return NextResponse.json(
-      { ok: false, error: "Cron is not configured" },
-      { status: 500 },
-    );
-  }
-
-  if (request.headers.get("authorization") !== `Bearer ${cronSecret}`) {
-    console.warn("[nightly-enrich] Rejected unauthorized request");
-    return NextResponse.json(
-      { ok: false, error: "Unauthorized" },
-      { status: 401 },
-    );
-  }
+if (!process.env.CRON_SECRET || authHeader !== `Bearer ${process.env.CRON_SECRET}`) {
+  return NextResponse.json(
+    { error: "Unauthorized" },
+    { status: 401 },
+  );
+}
 
   const run = await prisma.enrichmentRun.create({
     data: {
       source: "vercel-cron",
-      startedAt,
+      startedAt: new Date(),
     },
   });
 
-  console.log(
-    `[nightly-enrich] Run #${run.id} started at ${startedAt.toISOString()}`,
-  );
+  const games = await prisma.game.findMany({
+    where: {
+      OR: [
+        { coverArtUrl: null },
+        { AND: [{ OR: [{ metacriticScore: null }, { metacriticScore: -1 }] }, { OR: [{ igdbCriticScore: null }, { igdbCriticCount: null }, { igdbCriticCount: { lt: 3 } }] }] },
+        { igdbRatingsCheckedAt: null },
+        { igdbRatingsCheckedAt: { lt: new Date(Date.now() - IGDB_REFRESH_MS) } },
+        { hltbMain: null },
+        { releaseDate: null },
+      ],
+    },
+    orderBy: {
+      updatedAt: "asc",
+    },
+    take: GAMES_PER_RUN,
+    select: {
+      id: true,
+      title: true,
+    },
+  });
 
   let gamesUpdated = 0;
   let gamesFailed = 0;
-  let gamesChecked = 0;
 
-  try {
-    const now = new Date();
-    const successfulCheckCutoff = new Date(
-      now.getTime() - SUCCESS_COOLDOWN_DAYS * 24 * 60 * 60 * 1000,
-    );
-    const failedCheckCutoff = new Date(
-      now.getTime() - FAILED_COOLDOWN_HOURS * 60 * 60 * 1000,
-    );
+  const results: {
+    id: number;
+    title: string;
+    status: "checked" | "updated" | "failed";
+    changedFields: string[];
+    error?: string;
+  }[] = [];
 
-    // Rotate through the complete library, not only games missing metadata.
-    // Never-checked games are selected first. Afterwards, completed checks
-    // wait 30 days and failures can retry after 24 hours.
-    const candidates = await prisma.game.findMany({
-      select: {
-        id: true,
-        title: true,
-        coverArtUrl: true,
-        metacriticScore: true,
-        hltbMain: true,
-        releaseDate: true,
-        enrichmentLogs: {
-          orderBy: { createdAt: "desc" },
-          take: 1,
-          select: {
-            status: true,
-            createdAt: true,
-          },
-        },
-      },
-    });
+  for (const game of games) {
+    try {
+      const before = await getSnapshot(game.id);
 
-    const eligible = candidates.filter((game) => {
-      const latestLog = game.enrichmentLogs[0];
-      if (!latestLog) return true;
+      await enrichSingleGame(game.id);
 
-      if (latestLog.status === "failed") {
-        return latestLog.createdAt <= failedCheckCutoff;
+      const after = await getSnapshot(game.id);
+
+      const changedFields = getChangedFields(before, after);
+      const status = changedFields.length > 0 ? "updated" : "checked";
+
+      if (status === "updated") {
+        gamesUpdated += 1;
       }
 
-      return latestLog.createdAt <= successfulCheckCutoff;
-    });
-
-    const games = eligible
-      .sort((a, b) => {
-        const aNeverChecked = a.enrichmentLogs.length === 0;
-        const bNeverChecked = b.enrichmentLogs.length === 0;
-
-        if (aNeverChecked !== bNeverChecked) return aNeverChecked ? -1 : 1;
-
-        const aMissing = countMissingMetadata(a);
-        const bMissing = countMissingMetadata(b);
-
-        if (aMissing !== bMissing) return bMissing - aMissing;
-
-        const aCheckedAt = a.enrichmentLogs[0]?.createdAt.getTime() ?? 0;
-        const bCheckedAt = b.enrichmentLogs[0]?.createdAt.getTime() ?? 0;
-
-        if (aCheckedAt !== bCheckedAt) return aCheckedAt - bCheckedAt;
-        return a.id - b.id;
-      })
-      .slice(0, GAMES_PER_RUN)
-      .map(({ id, title }) => ({ id, title }));
-
-    console.log(
-      `[nightly-enrich] ${candidates.length} total games, ${eligible.length} eligible, ${games.length} selected`,
-    );
-
-    if (games.length > 0) {
-      console.log(
-        `[nightly-enrich] Selected: ${games.map((game) => `${game.id}:${game.title}`).join(" | ")}`,
-      );
-    }
-
-    const results: {
-      id: number;
-      title: string;
-      status: "checked" | "updated" | "failed";
-      changedFields: string[];
-      error?: string;
-    }[] = [];
-
-    for (const game of games) {
-      gamesChecked += 1;
-
-      try {
-        const result = await enrichSingleGame(game.id);
-        const status = result?.updated ? "updated" : "checked";
-        const changedFields = result?.changedFields ?? [];
-
-        if (status === "updated") gamesUpdated += 1;
-
-        await prisma.enrichmentLog.create({
-          data: {
-            runId: run.id,
-            gameId: game.id,
-            gameTitle: game.title,
-            status,
-            changedFields,
-          },
-        });
-
-        console.log(
-          status === "updated"
-            ? `[nightly-enrich] Updated ${game.id}:${game.title} (${changedFields.join(", ")})`
-            : `[nightly-enrich] Checked ${game.id}:${game.title} — no changes`,
-        );
-
-        results.push({
-          id: game.id,
-          title: game.title,
+      await prisma.enrichmentLog.create({
+        data: {
+          runId: run.id,
+          gameId: game.id,
+          gameTitle: game.title,
           status,
           changedFields,
-        });
-      } catch (error) {
-        gamesFailed += 1;
-        const message =
-          error instanceof Error ? error.message : "Unknown enrichment error";
+        },
+      });
 
-        await prisma.enrichmentLog.create({
-          data: {
-            runId: run.id,
-            gameId: game.id,
-            gameTitle: game.title,
-            status: "failed",
-            changedFields: [],
-            error: message,
-          },
-        });
+      results.push({
+        id: game.id,
+        title: game.title,
+        status,
+        changedFields,
+      });
+    } catch (error) {
+      gamesFailed += 1;
 
-        console.error(
-          `[nightly-enrich] Failed ${game.id}:${game.title}: ${message}`,
-        );
+      const message =
+        error instanceof Error ? error.message : "Unknown error";
 
-        results.push({
-          id: game.id,
-          title: game.title,
+      await prisma.enrichmentLog.create({
+        data: {
+          runId: run.id,
+          gameId: game.id,
+          gameTitle: game.title,
           status: "failed",
           changedFields: [],
           error: message,
-        });
-      }
+        },
+      });
+
+      results.push({
+        id: game.id,
+        title: game.title,
+        status: "failed",
+        changedFields: [],
+        error: message,
+      });
     }
 
-    const finishedAt = new Date();
-
-    await prisma.enrichmentRun.update({
-      where: { id: run.id },
-      data: {
-        finishedAt,
-        gamesChecked,
-        gamesUpdated,
-        gamesFailed,
-      },
-    });
-
-    const summary = {
-      ok: true,
-      runId: run.id,
-      checked: gamesChecked,
-      updated: gamesUpdated,
-      failed: gamesFailed,
-      durationMs: finishedAt.getTime() - startedAt.getTime(),
-      results,
-    };
-
-    console.log(`[nightly-enrich] Run #${run.id} finished`, summary);
-    return NextResponse.json(summary);
-  } catch (error) {
-    const finishedAt = new Date();
-    const message = error instanceof Error ? error.message : "Unknown error";
-
-    await prisma.enrichmentRun.update({
-      where: { id: run.id },
-      data: {
-        finishedAt,
-        gamesChecked,
-        gamesUpdated,
-        gamesFailed: gamesFailed + 1,
-      },
-    });
-
-    console.error(`[nightly-enrich] Run #${run.id} failed: ${message}`, error);
-
-    return NextResponse.json(
-      { ok: false, runId: run.id, error: message },
-      { status: 500 },
-    );
+    await sleep(1000);
   }
+
+  await prisma.enrichmentRun.update({
+    where: {
+      id: run.id,
+    },
+    data: {
+      finishedAt: new Date(),
+      gamesChecked: games.length,
+      gamesUpdated,
+      gamesFailed,
+    },
+  });
+
+  return NextResponse.json({
+    ok: true,
+    runId: run.id,
+    checked: games.length,
+    updated: gamesUpdated,
+    failed: gamesFailed,
+    results,
+  });
 }
 
-function countMissingMetadata(game: {
-  coverArtUrl: string | null;
-  metacriticScore: number | null;
-  hltbMain: number | null;
-  releaseDate: Date | null;
-}) {
-  return [
-    game.coverArtUrl,
-    game.metacriticScore,
-    game.hltbMain,
-    game.releaseDate,
-  ].filter((value) => value == null).length;
+async function getSnapshot(gameId: number): Promise<BeforeAfterSnapshot> {
+  const game = await prisma.game.findUnique({
+    where: {
+      id: gameId,
+    },
+    select: {
+      coverArtUrl: true,
+      metacriticScore: true,
+      igdbCriticScore: true,
+      igdbCriticCount: true,
+      igdbCommunityScore: true,
+      igdbCommunityCount: true,
+
+      hltbMain: true,
+      hltbMainExtra: true,
+      hltbCompletionist: true,
+      releaseDate: true,
+    },
+  });
+
+  if (!game) {
+    throw new Error(`Game ${gameId} not found`);
+  }
+
+  return game;
+}
+
+function getChangedFields(
+  before: BeforeAfterSnapshot,
+  after: BeforeAfterSnapshot,
+) {
+  const changedFields: string[] = [];
+
+  for (const field of ["igdbCriticScore", "igdbCriticCount", "igdbCommunityScore", "igdbCommunityCount"] as const) {
+    if (before[field] !== after[field]) changedFields.push(field);
+  }
+
+  if (before.coverArtUrl !== after.coverArtUrl) {
+    changedFields.push("coverArtUrl");
+  }
+
+  if (before.metacriticScore !== after.metacriticScore) {
+    changedFields.push("metacriticScore");
+  }
+
+  if (before.hltbMain !== after.hltbMain) {
+    changedFields.push("hltbMain");
+  }
+
+  if (before.hltbMainExtra !== after.hltbMainExtra) {
+    changedFields.push("hltbMainExtra");
+  }
+
+  if (before.hltbCompletionist !== after.hltbCompletionist) {
+    changedFields.push("hltbCompletionist");
+  }
+
+  const beforeRelease = before.releaseDate?.toISOString() ?? null;
+  const afterRelease = after.releaseDate?.toISOString() ?? null;
+
+  if (beforeRelease !== afterRelease) {
+    changedFields.push("releaseDate");
+  }
+
+  return changedFields;
+}
+
+function sleep(ms: number) {
+  return new Promise((resolve) => setTimeout(resolve, ms));
 }

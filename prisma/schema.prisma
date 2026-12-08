@@ -51,6 +51,11 @@ model Game {
   metadataOverride MetadataOverride?
 
   metacriticScore Int?
+  igdbCriticScore Float?
+  igdbCriticCount Int?
+  igdbCommunityScore Float?
+  igdbCommunityCount Int?
+  igdbRatingsCheckedAt DateTime?
 
   isEndless     Boolean @default(false)
 

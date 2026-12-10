@@ -42,7 +42,15 @@ if (!process.env.CRON_SECRET || authHeader !== `Bearer ${process.env.CRON_SECRET
     where: {
       OR: [
         { coverArtUrl: null },
-        { AND: [{ OR: [{ metacriticScore: null }, { metacriticScore: -1 }] }, { OR: [{ igdbCriticScore: null }, { igdbCriticCount: null }, { igdbCriticCount: { lt: 3 } }] }] },
+        { metacriticScore: null },
+        { metacriticScore: { lt: 0 } },
+        { metacriticScore: { gt: 100 } },
+        { igdbCriticScore: null },
+        { igdbCriticScore: { lt: 0 } },
+        { igdbCriticScore: { gt: 100 } },
+        { igdbCommunityScore: null },
+        { igdbCommunityScore: { lt: 0 } },
+        { igdbCommunityScore: { gt: 100 } },
         { igdbRatingsCheckedAt: null },
         { igdbRatingsCheckedAt: { lt: new Date(Date.now() - IGDB_REFRESH_MS) } },
         { hltbMain: null },

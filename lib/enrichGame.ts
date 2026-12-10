@@ -1,3 +1,4 @@
+import { validScore } from "@/lib/externalRatings";
 import { fetchIgdbRatings, IGDB_REFRESH_MS } from "@/lib/igdbRatings";
 import { prisma } from "@/lib/prisma";
 import { HowLongToBeatService } from "howlongtobeat";
@@ -179,7 +180,6 @@ export async function enrichSingleGame(gameId: number, forceRatings = false) {
   });
 
   if (!game) return;
-
   const gameTitle = game.title;
 
   const override = game.metadataOverride;
@@ -199,23 +199,16 @@ export async function enrichSingleGame(gameId: number, forceRatings = false) {
     override: override?.hltbName,
   });
 
-  async function independently<T>(
-  provider: string,
-  work: Promise<T>
-): Promise<T | null> {
-  try {
-    const result = await work;
-
-    if (result == null) {
-      console.warn(`[${provider}] No result for ${gameTitle}`);
+  async function independently<T>(provider: string, work: Promise<T>): Promise<T | null> {
+    try {
+      const result = await work;
+      if (result == null) console.warn(`[${provider}] No result for ${gameTitle}`);
+      return result;
+    } catch (error) {
+      console.warn(`[${provider}] Failed for ${gameTitle}`, error);
+      return null;
     }
-
-    return result;
-  } catch (error) {
-    console.warn(`[${provider}] Failed for ${gameTitle}`, error);
-    return null;
   }
-}
 
   const [rawgData, hltbData, igdbCoverUrl] = await Promise.all([
     independently("RAWG / Metacritic", getRawgData(rawgSearchName)),
@@ -251,8 +244,7 @@ export async function enrichSingleGame(gameId: number, forceRatings = false) {
   manualMetacritic ??
   (shouldUpdateMetacritic
     ? (
-        game.metacriticScore == null ||
-        game.metacriticScore === -1
+        !validScore(game.metacriticScore)
       )
         ? rawgData?.metacritic ?? game.metacriticScore
         : game.metacriticScore
@@ -297,7 +289,7 @@ export async function enrichSingleGame(gameId: number, forceRatings = false) {
         null
       : game.hltbCompletionist;
 
-  const shouldCheckRatings = forceRatings || !game.igdbRatingsCheckedAt || Date.now() - game.igdbRatingsCheckedAt.getTime() >= IGDB_REFRESH_MS;
+  const shouldCheckRatings = forceRatings || !validScore(game.igdbCriticScore) || !validScore(game.igdbCommunityScore) || !game.igdbRatingsCheckedAt || Date.now() - game.igdbRatingsCheckedAt.getTime() >= IGDB_REFRESH_MS;
   const fetchedRatings = shouldCheckRatings
     ? await independently("IGDB ratings", fetchIgdbRatings(igdbSearchName, {
         coverArtUrl: safeCoverArtUrl,

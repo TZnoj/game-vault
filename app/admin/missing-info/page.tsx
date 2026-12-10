@@ -1,4 +1,4 @@
-import { getCriticRating } from "@/lib/externalRatings";
+import { validScore } from "@/lib/externalRatings";
 import Image from "next/image";
 import Link from "next/link";
 import { prisma } from "@/lib/prisma";
@@ -82,7 +82,9 @@ export default async function MissingInfoPage() {
 
       if (!game.coverArtUrl) missing.push("Cover");
       if (game.hltbMain == null) missing.push("HLTB");
-      if (!getCriticRating(game)) missing.push("Critic Score");
+      if (!validScore(game.metacriticScore)) missing.push("Metacritic");
+      if (!validScore(game.igdbCriticScore)) missing.push("IGDB Critics");
+      if (!validScore(game.igdbCommunityScore)) missing.push("IGDB Community");
       if (!userGame?.platform) missing.push("Platform");
       if (game.gameGenres.length === 0) missing.push("Genre");
       if (!game.franchise) missing.push("Franchise");
@@ -157,6 +159,9 @@ export default async function MissingInfoPage() {
           <StatCard label="Missing HLTB" value={missingHltb} />
           <StatCard label="Missing Platforms" value={missingPlatform} />
           <StatCard label="Missing Genres" value={missingGenre} />
+          { ["Metacritic", "IGDB Critics", "IGDB Community"].map((label) => (
+            <StatCard key={label} label={`Missing ${label}`} value={rows.filter((row) => row.missing.includes(label)).length} />
+          )) }
         </section>
 
         <div className="overflow-hidden rounded-xl border border-zinc-800 bg-zinc-900">

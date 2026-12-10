@@ -247,10 +247,8 @@ async function updateGame(formData: FormData) {
         coverArtUrl: coverArtUrl || null,
         metacriticScore: parseNullableNumber(formData.get("metacriticScore")),
         hltbMain: parseNullableNumber(formData.get("hltbMain")),
-        hltbMainExtra: parseNullableNumber(formData.get("hltbMainExtra")),
-        hltbCompletionist: parseNullableNumber(
-          formData.get("hltbCompletionist"),
-        ),
+        igdbCriticScore: parseNullableNumber(formData.get("igdbCriticScore")),
+        igdbCommunityScore: parseNullableNumber(formData.get("igdbCommunityScore")),
       },
     });
 
@@ -606,32 +604,32 @@ export default async function EditGamePage({
                   />
                 </Field>
 
+                <Field label="IGDB Critics">
+                  <input
+                    name="igdbCriticScore"
+                    type="number"
+                    step="any" min="0" max="100"
+                    defaultValue={game.igdbCriticScore ?? ""}
+                    className="input"
+                  />
+                </Field>
+
+                <Field label="IGDB Community">
+                  <input
+                    name="igdbCommunityScore"
+                    type="number"
+                    step="any" min="0" max="100"
+                    defaultValue={game.igdbCommunityScore ?? ""}
+                    className="input"
+                  />
+                </Field>
+
                 <Field label="HLTB Main">
                   <input
                     name="hltbMain"
                     type="number"
                     step="0.5"
                     defaultValue={game.hltbMain ?? ""}
-                    className="input"
-                  />
-                </Field>
-
-                <Field label="HLTB Main Extra">
-                  <input
-                    name="hltbMainExtra"
-                    type="number"
-                    step="0.5"
-                    defaultValue={game.hltbMainExtra ?? ""}
-                    className="input"
-                  />
-                </Field>
-
-                <Field label="HLTB Completionist">
-                  <input
-                    name="hltbCompletionist"
-                    type="number"
-                    step="0.5"
-                    defaultValue={game.hltbCompletionist ?? ""}
                     className="input"
                   />
                 </Field>

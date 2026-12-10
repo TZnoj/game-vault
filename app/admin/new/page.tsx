@@ -90,10 +90,8 @@ async function createGame(formData: FormData) {
         coverArtUrl: coverArtUrl || null,
         metacriticScore: parseNullableNumber(formData.get("metacriticScore")),
         hltbMain: parseNullableNumber(formData.get("hltbMain")),
-        hltbMainExtra: parseNullableNumber(formData.get("hltbMainExtra")),
-        hltbCompletionist: parseNullableNumber(
-          formData.get("hltbCompletionist"),
-        ),
+        igdbCriticScore: parseNullableNumber(formData.get("igdbCriticScore")),
+        igdbCommunityScore: parseNullableNumber(formData.get("igdbCommunityScore")),
       },
     });
 
@@ -227,27 +225,27 @@ export default async function NewGamePage() {
                 />
               </Field>
 
+              <Field label="IGDB Critics">
+                <input
+                  name="igdbCriticScore"
+                  type="number"
+                  step="any" min="0" max="100"
+                  className="w-full rounded-lg border border-zinc-700 bg-zinc-950 px-4 py-3 text-white outline-none focus:border-zinc-400"
+                />
+              </Field>
+
+              <Field label="IGDB Community">
+                <input
+                  name="igdbCommunityScore"
+                  type="number"
+                  step="any" min="0" max="100"
+                  className="w-full rounded-lg border border-zinc-700 bg-zinc-950 px-4 py-3 text-white outline-none focus:border-zinc-400"
+                />
+              </Field>
+
               <Field label="HLTB Main">
                 <input
                   name="hltbMain"
-                  type="number"
-                  step="0.5"
-                  className="w-full rounded-lg border border-zinc-700 bg-zinc-950 px-4 py-3 text-white outline-none focus:border-zinc-400"
-                />
-              </Field>
-
-              <Field label="HLTB Main Extra">
-                <input
-                  name="hltbMainExtra"
-                  type="number"
-                  step="0.5"
-                  className="w-full rounded-lg border border-zinc-700 bg-zinc-950 px-4 py-3 text-white outline-none focus:border-zinc-400"
-                />
-              </Field>
-
-              <Field label="HLTB Completionist">
-                <input
-                  name="hltbCompletionist"
                   type="number"
                   step="0.5"
                   className="w-full rounded-lg border border-zinc-700 bg-zinc-950 px-4 py-3 text-white outline-none focus:border-zinc-400"

@@ -288,11 +288,22 @@ export default async function GamePage({ params }: PageProps) {
                   value={formatHours(game.hltbMain)}
                 />
                 <InfoCard
-                  label={externalRating?.source ?? "External Rating"}
+                  label="External Rating"
                   value={
-                    externalRating
-                      ? `${Math.round(externalRating.score)}/100`
-                      : "N/A"
+                    externalRating ? (
+                      <>
+                        {Math.round(externalRating.score)}/100
+                        <span className="mt-1 block text-xs font-normal text-zinc-400">
+                          {externalRating.source}
+                          {externalRating.source === "IGDB Critics" &&
+                            game.igdbCriticCount != null && game.igdbCriticCount > 0 &&
+                            ` · ${game.igdbCriticCount} ${game.igdbCriticCount === 1 ? "rating" : "ratings"}`}
+                          {externalRating.source === "IGDB Community" &&
+                            game.igdbCommunityCount != null && game.igdbCommunityCount > 0 &&
+                            ` · ${game.igdbCommunityCount} ${game.igdbCommunityCount === 1 ? "rating" : "ratings"}`}
+                        </span>
+                      </>
+                    ) : "N/A"
                   }
                 />
                 <InfoCard
@@ -306,14 +317,6 @@ export default async function GamePage({ params }: PageProps) {
                 <InfoCard
                   label="Overall Rating"
                   value={<RatingBadge rating={review?.overallRating} compact />}
-                />
-                <InfoCard
-                  label="IGDB Critics"
-                  value={formatIgdbRating(game.igdbCriticScore, game.igdbCriticCount)}
-                />
-                <InfoCard
-                  label="IGDB Community"
-                  value={formatIgdbRating(game.igdbCommunityScore, game.igdbCommunityCount)}
                 />
               </div>
             </section>
@@ -451,21 +454,6 @@ function SectionHeading({
         <p className="mt-1 text-sm text-zinc-400">{description}</p>
       )}
     </div>
-  );
-}
-
-function formatIgdbRating(score: number | null | undefined, count: number | null | undefined) {
-  if (score == null || !Number.isFinite(score) || score < 0 || score > 100) return "N/A";
-
-  return (
-    <>
-      {Math.round(score)}/100
-      {count != null && count > 0 && (
-        <span className="mt-1 block text-xs font-normal text-zinc-400">
-          {count} {count === 1 ? "rating" : "ratings"}
-        </span>
-      )}
-    </>
   );
 }
 

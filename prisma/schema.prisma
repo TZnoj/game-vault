@@ -281,3 +281,13 @@ model UpcomingGame {
   position Int @default(0)
   game Game @relation(fields: [gameId], references: [id], onDelete: Cascade)
 }
+
+// Append-only commitment audit events, maintained by database trigger.
+model PlannerCommitmentEvent {
+  id Int @id @default(autoincrement())
+  year Int
+  gameId Int
+  committed Boolean
+  occurredAt DateTime @default(now())
+  @@index([year, gameId, occurredAt])
+}

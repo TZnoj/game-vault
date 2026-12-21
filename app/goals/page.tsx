@@ -63,7 +63,7 @@ export default async function GoalsPage({searchParams}:{searchParams:Promise<{ye
     0,
     1,
   );
-  const elapsedMonths = currentMonthIndex + currentMonthProgress;
+  const elapsedMonths = currentYear<actualYear?12:currentYear>actualYear?0:currentMonthIndex + currentMonthProgress;
 
   const userGames = (await prisma.userGame.findMany({
     include: {
@@ -196,7 +196,7 @@ export default async function GoalsPage({searchParams}:{searchParams:Promise<{ye
                   : "border-amber-500/30 bg-amber-500/10 text-amber-300"
               }`}
             >
-              {isOnTrack ? "On pace to reach your goal" : "Behind the required pace"}
+              {currentYear<actualYear?(remainingGames===0?"Goal achieved":"Goal not reached"):currentYear>actualYear?"Upcoming goal":isOnTrack ? "On pace to reach your goal" : "Behind the required pace"}
             </div>
           </div>
 
@@ -210,7 +210,7 @@ export default async function GoalsPage({searchParams}:{searchParams:Promise<{ye
           </div>
         </section>
 
-        <section className="mt-6 grid gap-4 sm:grid-cols-2 xl:grid-cols-4">
+        {currentYear===actualYear?<section className="mt-6 grid gap-4 sm:grid-cols-2 xl:grid-cols-4">
           <PaceCard
             label="Current Pace"
             value={`${projectedGames.toFixed(1)} games/year`}
@@ -248,7 +248,7 @@ export default async function GoalsPage({searchParams}:{searchParams:Promise<{ye
                   : `${currentMonthCompleted} completed • ${currentMonthNeeded} more to reach this month's target`
             }
           />
-        </section>
+        </section>:<section className="mt-6 grid gap-4 sm:grid-cols-2"><StatCard label={currentYear<actualYear?"Final monthly average":"Target monthly pace"} value={(currentYear<actualYear?completedThisYear.length/12:YEARLY_GAME_GOAL/12).toFixed(2)}/><StatCard label={currentYear<actualYear?"Final goal achievement":"Annual target"} value={currentYear<actualYear?`${rawProgressPercent.toFixed(1)}%`:YEARLY_GAME_GOAL}/></section>}
 
         <section className="mt-8 rounded-2xl border border-zinc-800 bg-zinc-900 p-5 sm:p-6">
           <div className="flex flex-wrap items-end justify-between gap-3">
@@ -312,7 +312,7 @@ export default async function GoalsPage({searchParams}:{searchParams:Promise<{ye
           <StatCard
             label="Average Per Month"
             value={averageGamesPerMonth.toFixed(2)}
-            detail="Uses the partial current month"
+            detail={currentYear<actualYear?"Full calendar year":currentYear>actualYear?"Year not started":"Uses the partial current month"}
           />
           <StatCard
             label="Best Streak"

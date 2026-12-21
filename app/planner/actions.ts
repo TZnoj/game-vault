@@ -1,4 +1,5 @@
 "use server";
+import { isPlannerEligible } from "@/lib/plannerEligibility";
 import { prisma } from "@/lib/prisma";
 import { requireAdmin } from "@/lib/adminAuth";
 import { revalidatePath } from "next/cache";
@@ -26,10 +27,14 @@ export async function addGame(form: FormData) {
   const gameId = idSchema.parse(form.get("gameId"));
   const priority = z.enum(["MUST_PLAY","PLANNED","CONSIDERING"]).parse(form.get("priority"));
   const games = await prisma.game.findMany({include:{franchise:true,gameGenres:{include:{genre:true}},userGames:{include:{reviews:{orderBy:[{reviewDate:"desc"},{id:"desc"}]}}}}});
+  const game = games.find(g=>g.id===gameId);
+  if (!game || !isPlannerEligible(game)) throw new Error("Only not-started or backlog games can be added.");
   const pool = buildRecommendedNext(games);
   const matchSnapshot = [...pool.surprisePool,...pool.lowestMatchPool].find(r=>r.game.id===gameId)?.match ?? null;
   await prisma.$transaction(async tx => {
     await tx.gamePlan.upsert({where:{year},create:{year},update:{}});
+    const existing = await tx.gamePlanEntry.findUnique({where:{year_gameId:{year,gameId}}});
+    if(existing && !existing.removedAt) return;
     const max = await tx.gamePlanEntry.aggregate({where:{year},_max:{position:true}});
     await tx.gamePlanEntry.upsert({where:{year_gameId:{year,gameId}},create:{year,gameId,priority,matchSnapshot,position:(max._max.position??0)+1},update:{removedAt:null,priority}});
   });
@@ -51,7 +56,7 @@ export async function removeEntry(form: FormData) {
 export async function queueGame(form: FormData) {
   await requireAdmin(); const gameId=idSchema.parse(form.get("gameId"));
   if(form.get("remove")) await prisma.upcomingGame.deleteMany({where:{gameId}});
-  else { const max=await prisma.upcomingGame.aggregate({_max:{position:true}}); const position=form.get("position") ? z.coerce.number().int().min(0).max(100000).parse(form.get("position")) : (max._max.position??0)+1; await prisma.upcomingGame.upsert({where:{gameId},create:{gameId,position},update:{position}}); }
+  else { const existing=await prisma.upcomingGame.findUnique({where:{gameId}}); if(!existing){const game=await prisma.game.findUnique({where:{id:gameId},include:{userGames:true}});if(!game||!isPlannerEligible(game))throw new Error("Only not-started or backlog games can be queued.");} else if(!form.get("position")) return; const max=await prisma.upcomingGame.aggregate({_max:{position:true}}); const position=form.get("position") ? z.coerce.number().int().min(0).max(100000).parse(form.get("position")) : (max._max.position??0)+1; await prisma.upcomingGame.upsert({where:{gameId},create:{gameId,position},update:{position}}); }
   refresh();
 }
 export async function carryForward(form: FormData) {

@@ -1,3 +1,5 @@
+import { calendarYear } from "@/lib/plannerEvaluation";
+export const dynamic = "force-dynamic";
 import Link from "next/link";
 import { prisma } from "@/lib/prisma";
 
@@ -45,9 +47,11 @@ type MonthlyTotal = {
   isCurrent: boolean;
 };
 
-export default async function GoalsPage() {
-  const now = new Date();
-  const currentYear = now.getFullYear();
+export default async function GoalsPage({searchParams}:{searchParams:Promise<{year?:string}>}) {
+  const actualYear=calendarYear(); const requested=Number((await searchParams).year);
+  const currentYear=Number.isInteger(requested)&&requested>=2000&&requested<=2100?requested:actualYear;
+  const local=new Date(new Date().toLocaleString("en-US",{timeZone:"America/Toronto"}));
+  const now=currentYear<actualYear?new Date(currentYear,11,31,23,59,59):currentYear>actualYear?new Date(currentYear,0,1):local;
   const lockedGoal = await prisma.gamePlan.findUnique({ where: { year: currentYear } });
   const YEARLY_GAME_GOAL = lockedGoal?.lockedAt ? lockedGoal.targetGames : 20;
   const currentMonthIndex = now.getMonth();
@@ -79,7 +83,7 @@ export default async function GoalsPage() {
         return false;
       }
 
-      return new Date(userGame.dateCompleted).getFullYear() === currentYear;
+      return new Date(userGame.dateCompleted).getUTCFullYear() === currentYear;
     })
     .sort(
       (a, b) =>
@@ -94,7 +98,7 @@ export default async function GoalsPage() {
     count: completedThisYear.filter(
       (userGame) =>
         userGame.dateCompleted &&
-        new Date(userGame.dateCompleted).getMonth() === monthIndex,
+        new Date(userGame.dateCompleted).getUTCMonth() === monthIndex,
     ).length,
     isFuture: monthIndex > currentMonthIndex,
     isCurrent: monthIndex === currentMonthIndex,
@@ -158,7 +162,7 @@ export default async function GoalsPage() {
           <p className="text-xs font-semibold uppercase tracking-[0.22em] text-zinc-500">
             Annual goals
           </p>
-          <h1 className="mt-2 text-4xl font-bold tracking-tight">{currentYear} Goals</h1>
+          <h1 className="mt-2 text-4xl font-bold tracking-tight">{currentYear} Goals</h1><form className="mt-3 flex gap-2"><input className="rounded border border-zinc-700 bg-zinc-900 p-2" name="year" type="number" min="2000" max="2100" defaultValue={currentYear}/><button className="rounded bg-zinc-700 px-3">View year</button><Link className="p-2" href="/goals">Current year</Link></form>
           <p className="mt-2 max-w-2xl text-zinc-400">
             Your completion target, current pace, monthly performance, and every
             game finished this year.

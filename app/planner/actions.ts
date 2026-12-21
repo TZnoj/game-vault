@@ -54,3 +54,7 @@ export async function queueGame(form: FormData) {
   else { const max=await prisma.upcomingGame.aggregate({_max:{position:true}}); const position=form.get("position") ? z.coerce.number().int().min(0).max(100000).parse(form.get("position")) : (max._max.position??0)+1; await prisma.upcomingGame.upsert({where:{gameId},create:{gameId,position},update:{position}}); }
   refresh();
 }
+export async function carryForward(form: FormData) {
+ await requireAdmin(); const id=idSchema.parse(form.get('id'));
+ await prisma.$transaction(async tx=>{const e=await tx.gamePlanEntry.findUniqueOrThrow({where:{id}});const year=yearSchema.parse(e.year+1);if(e.removedAt)return;await tx.gamePlan.upsert({where:{year},create:{year},update:{}});const max=await tx.gamePlanEntry.aggregate({where:{year},_max:{position:true}});const existing=await tx.gamePlanEntry.findUnique({where:{year_gameId:{year,gameId:e.gameId}}});if(existing&&!existing.removedAt)throw new Error('Game already in next year');await tx.gamePlanEntry.upsert({where:{year_gameId:{year,gameId:e.gameId}},create:{year,gameId:e.gameId,priority:e.priority,estimatedHours:e.estimatedHours,notes:e.notes,matchSnapshot:e.matchSnapshot,position:(max._max.position??0)+1},update:{removedAt:null,priority:e.priority,month:null,estimatedHours:e.estimatedHours,notes:e.notes,position:(max._max.position??0)+1}});await tx.gamePlanEntry.update({where:{id},data:{removedAt:new Date()}});});refresh();
+}

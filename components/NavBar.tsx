@@ -16,6 +16,7 @@ export async function NavBar() {
           <NavLink href="/hall-of-fame">Hall of Fame</NavLink>
           <NavLink href="/timeline">Timeline</NavLink>
           <NavLink href="/goals">Goals</NavLink>
+          <NavLink href="/planner">Planner</NavLink>
           <NavLink href="/platforms">Platforms</NavLink>
           <NavLink href="/franchises">Franchises</NavLink>
           <NavLink href="/backlog">Backlog</NavLink>

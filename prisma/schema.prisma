@@ -79,6 +79,8 @@ model Game {
   userGames UserGame[]
 
   enrichmentLogs EnrichmentLog[]
+  planEntries GamePlanEntry[]
+  upcoming UpcomingGame?
 
   genreOverride GenreOverride?
 }
@@ -236,4 +238,46 @@ model EnrichmentLog {
   game Game? @relation(fields: [gameId], references: [id])
 
   createdAt DateTime @default(now())
+}
+model GamePlan {
+  year Int @id
+  targetGames Int @default(20)
+  targetHours Float @default(500)
+  reserve Int @default(20)
+  lockedAt DateTime?
+  entries GamePlanEntry[]
+  revisions GoalRevision[]
+}
+
+model GamePlanEntry {
+  id Int @id @default(autoincrement())
+  year Int
+  gameId Int
+  priority String @default("PLANNED")
+  position Int @default(0)
+  month Int?
+  estimatedHours Float?
+  matchSnapshot Float?
+  notes String @default("")
+  addedAt DateTime @default(now())
+  removedAt DateTime?
+  plan GamePlan @relation(fields: [year], references: [year], onDelete: Cascade)
+  game Game @relation(fields: [gameId], references: [id], onDelete: Cascade)
+  @@unique([year, gameId])
+}
+
+model GoalRevision {
+  id Int @id @default(autoincrement())
+  year Int
+  targetGames Int
+  targetHours Float
+  reserve Int
+  createdAt DateTime @default(now())
+  plan GamePlan @relation(fields: [year], references: [year], onDelete: Cascade)
+}
+
+model UpcomingGame {
+  gameId Int @id
+  position Int @default(0)
+  game Game @relation(fields: [gameId], references: [id], onDelete: Cascade)
 }

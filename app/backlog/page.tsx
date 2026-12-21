@@ -32,6 +32,10 @@ type BacklogUserGame = {
   };
 };
 
+export default async function BacklogPage({searchParams}: {searchParams: Promise<{planned?:string;year?:string}>}) {
+  const params = await searchParams;
+  const year = Number(params.year) || new Date().getFullYear();
+  const planned = new Set((await prisma.gamePlanEntry.findMany({where:{year,removedAt:null},select:{gameId:true}})).map(e=>e.gameId));
 const backlogCopies = (await prisma.userGame.findMany({
   where: {
     status: {
@@ -66,9 +70,7 @@ const backlogCopies = (await prisma.userGame.findMany({
   },
 })) as BacklogUserGame[];
 
-const backlogGames = dedupeBacklogCopies(backlogCopies);
-
-export default async function BacklogPage() {
+const backlogGames = dedupeBacklogCopies(backlogCopies).filter(g=>params.planned === "yes" ? planned.has(g.game.id) : params.planned === "no" ? !planned.has(g.game.id) : true);
 
   const estimatedHoursRemaining = backlogGames.reduce(
   (sum: number, userGame: BacklogUserGame) =>
@@ -150,6 +152,7 @@ export default async function BacklogPage() {
     <main className="min-h-screen bg-zinc-950 p-8 text-white">
       <div className="mb-8">
         <h1 className="text-4xl font-bold">Backlog</h1>
+        <div className="my-3 flex flex-wrap gap-3 text-sm"><Link href={`/backlog?year=${year}`}>All</Link><Link href={`/backlog?year=${year}&planned=yes`}>Planned</Link><Link href={`/backlog?year=${year}&planned=no`}>Unplanned</Link><Link href={`/planner?year=${year}`}>Planner · {year}</Link></div>
         <p className="mt-2 text-zinc-400">
           Unfinished games and estimated time remaining.
         </p>

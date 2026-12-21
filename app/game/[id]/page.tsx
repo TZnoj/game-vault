@@ -167,6 +167,7 @@ export default async function GamePage({ params }: PageProps) {
             <Link href="/" className="secondaryButton">
               ← Library
             </Link>
+            {isAdmin && <Link href={`/planner?game=${game.id}`} className="secondaryButton">Add to Plan</Link>}
             {isAdmin && (
               <Link href={`/admin/game/${game.id}`} className="secondaryButton">
                 ⚙ Edit

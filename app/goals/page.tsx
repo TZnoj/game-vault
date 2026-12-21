@@ -1,7 +1,7 @@
 import Link from "next/link";
 import { prisma } from "@/lib/prisma";
 
-const YEARLY_GAME_GOAL = 20;
+
 const MONTH_NAMES = [
   "January",
   "February",
@@ -48,6 +48,8 @@ type MonthlyTotal = {
 export default async function GoalsPage() {
   const now = new Date();
   const currentYear = now.getFullYear();
+  const lockedGoal = await prisma.gamePlan.findUnique({ where: { year: currentYear } });
+  const YEARLY_GAME_GOAL = lockedGoal?.lockedAt ? lockedGoal.targetGames : 20;
   const currentMonthIndex = now.getMonth();
   const monthStart = new Date(currentYear, currentMonthIndex, 1);
   const nextMonthStart = new Date(currentYear, currentMonthIndex + 1, 1);

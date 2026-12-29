@@ -1,4 +1,5 @@
 import Link from "next/link";
+import { getCriticRating } from "@/lib/externalRatings";
 import { prisma } from "@/lib/prisma";
 import {
   buildPersonalRecommendations,
@@ -15,6 +16,12 @@ type HealthGame = {
   slug: string | null;
   coverArtUrl: string | null;
   hltbMain: number | null;
+  metacriticScore: number | null;
+  igdbCriticScore: number | null;
+  igdbCriticCount: number | null;
+  igdbCommunityScore: number | null;
+  igdbCommunityCount: number | null;
+  igdbRatingsCheckedAt: Date | null;
   franchiseId: number | null;
   franchise: { id: number; name: string } | null;
   metadataOverride: {
@@ -141,7 +148,7 @@ function latestRecommendationReview(game: RecommendationGame) {
 }
 
 function scoreTone(score: number) {
-  if (score >= 98) return { label: "Perfect database", color: "text-emerald-300", bar: "bg-emerald-400" };
+  if (score === 100) return { label: "Perfect database", color: "text-emerald-300", bar: "bg-emerald-400" };
   if (score >= 90) return { label: "Excellent health", color: "text-lime-300", bar: "bg-lime-400" };
   if (score >= 75) return { label: "Good, with cleanup needed", color: "text-amber-300", bar: "bg-amber-400" };
   return { label: "Needs attention", color: "text-rose-300", bar: "bg-rose-400" };
@@ -185,6 +192,14 @@ export default async function AdminCollectionHealthPage() {
         game.userGames.every((copy) => copy.platform == null),
     )
     .map((game) => ({ id: game.id, title: game.title, detail: "No platform assigned" }));
+
+  const missingExternalRatings: IssueGame[] = games
+    .filter((game) => getCriticRating(game) === null)
+    .map((game) => ({ id: game.id, title: game.title,
+      detail: game.igdbRatingsCheckedAt
+        ? `No valid external rating stored · IGDB last checked ${game.igdbRatingsCheckedAt.toISOString().slice(0, 10)}`
+        : "No valid external rating stored · No recorded IGDB check",
+    }));
 
   const missingRatings: IssueGame[] = games
     .filter((game) => {
@@ -252,13 +267,14 @@ export default async function AdminCollectionHealthPage() {
     missingHltb.length +
     missingGenres.length +
     missingPlatforms.length +
+    missingExternalRatings.length +
     missingRatings.length +
     completedWithoutDate.length +
     playingWithoutDate.length +
     duplicateGroups.length +
     recommendationIssueCount;
 
-  const baseChecks = games.length * 4;
+  const baseChecks = games.length * 5;
   const reviewChecks = games.filter((game) => game.userGames.some((copy) => copy.status === "COMPLETED")).length;
   const dateChecks = games.reduce(
     (sum, game) =>
@@ -271,7 +287,7 @@ export default async function AdminCollectionHealthPage() {
   const possibleChecks = Math.max(1, baseChecks + reviewChecks + dateChecks + duplicateGroups.length + 4);
   const healthScore = Math.max(
     0,
-    Math.min(100, Math.round(((possibleChecks - actionableIssueCount) / possibleChecks) * 100)),
+    Math.min(actionableIssueCount === 0 ? 100 : 99, Math.round(((possibleChecks - actionableIssueCount) / possibleChecks) * 100)),
   );
   const tone = scoreTone(healthScore);
 
@@ -280,7 +296,8 @@ export default async function AdminCollectionHealthPage() {
     { title: "Missing HLTB", description: "Games without a Main Story estimate.", items: missingHltb, accent: "violet" },
     { title: "Missing Genres", description: "Games that cannot be categorized or recommended accurately.", items: missingGenres, accent: "fuchsia" },
     { title: "Missing Platforms", description: "Games with no library or metadata platform.", items: missingPlatforms, accent: "cyan" },
-    { title: "Missing Ratings", description: "Completed games that have not been reviewed.", items: missingRatings, accent: "amber" },
+    { title: "Missing Personal Ratings", description: "Completed games that have not been reviewed.", items: missingRatings, accent: "amber" },
+    { title: "Missing External Ratings", description: "Games without a valid Metacritic, IGDB critic or IGDB community score.", items: missingExternalRatings, accent: "amber" },
     { title: "Completed Without Date", description: "Completed copies missing a completion date.", items: completedWithoutDate, accent: "emerald" },
     { title: "Playing Without Start Date", description: "Active copies missing a start date.", items: playingWithoutDate, accent: "orange" },
   ] as const;
@@ -322,7 +339,7 @@ export default async function AdminCollectionHealthPage() {
               </div>
               <div className="mt-6 grid grid-cols-2 gap-3 sm:grid-cols-4">
                 <SummaryStat label="Games checked" value={games.length} />
-                <SummaryStat label="Metadata issues" value={missingCovers.length + missingHltb.length + missingGenres.length + missingPlatforms.length} />
+                <SummaryStat label="Metadata issues" value={missingCovers.length + missingHltb.length + missingGenres.length + missingPlatforms.length + missingExternalRatings.length} />
                 <SummaryStat label="Review/date issues" value={missingRatings.length + completedWithoutDate.length + playingWithoutDate.length} />
                 <SummaryStat label="Duplicate/reco issues" value={duplicateGroups.length + recommendationIssueCount} />
               </div>

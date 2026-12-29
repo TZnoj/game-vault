@@ -4,7 +4,6 @@ import { prisma } from "@/lib/prisma";
 import { requireAdmin } from "@/lib/adminAuth";
 import { revalidatePath } from "next/cache";
 import { z } from "zod";
-import { buildRecommendedNext } from "@/lib/recommendations";
 const yearSchema = z.coerce.number().int().min(2000).max(2100);
 const idSchema = z.coerce.number().int().positive();
 function refresh() { for (const path of ["/planner", "/goals", "/backlog", "/years", "/stats"]) revalidatePath(path); }
@@ -29,14 +28,12 @@ export async function addGame(form: FormData) {
   const games = await prisma.game.findMany({include:{franchise:true,gameGenres:{include:{genre:true}},userGames:{include:{reviews:{orderBy:[{reviewDate:"desc"},{id:"desc"}]}}}}});
   const game = games.find(g=>g.id===gameId);
   if (!game || !isPlannerEligible(game)) throw new Error("Only not-started, backlog or on-hold games can be added.");
-  const pool = buildRecommendedNext(games);
-  const matchSnapshot = [...pool.surprisePool,...pool.lowestMatchPool].find(r=>r.game.id===gameId)?.match ?? null;
   await prisma.$transaction(async tx => {
     await tx.gamePlan.upsert({where:{year},create:{year},update:{}});
     const existing = await tx.gamePlanEntry.findUnique({where:{year_gameId:{year,gameId}}});
     if(existing && !existing.removedAt) return;
     const active=await tx.gamePlanEntry.findMany({where:{year,removedAt:null},orderBy:[{position:"asc"},{id:"asc"}]});for(const [i,row] of active.entries())if(row.position!==i+1)await tx.gamePlanEntry.update({where:{id:row.id},data:{position:i+1}});const max={_max:{position:active.length}};
-    await tx.gamePlanEntry.upsert({where:{year_gameId:{year,gameId}},create:{year,gameId,priority,matchSnapshot,position:(max._max.position??0)+1},update:{removedAt:null,priority,addedAt:new Date(),position:(max._max.position??0)+1}});
+    await tx.gamePlanEntry.upsert({where:{year_gameId:{year,gameId}},create:{year,gameId,priority,position:(max._max.position??0)+1},update:{removedAt:null,priority,addedAt:new Date(),position:(max._max.position??0)+1}});
   });
   refresh();
 }
@@ -61,5 +58,5 @@ export async function queueGame(form: FormData) {
 }
 export async function carryForward(form: FormData) {
  await requireAdmin(); const id=idSchema.parse(form.get('id'));
- await prisma.$transaction(async tx=>{const e=await tx.gamePlanEntry.findUniqueOrThrow({where:{id}});const year=yearSchema.parse(e.year+1);if(e.removedAt)return;await tx.gamePlan.upsert({where:{year},create:{year},update:{}});const max=await tx.gamePlanEntry.aggregate({where:{year,removedAt:null},_max:{position:true}});const existing=await tx.gamePlanEntry.findUnique({where:{year_gameId:{year,gameId:e.gameId}}});if(existing&&!existing.removedAt)throw new Error('Game already in next year');await tx.gamePlanEntry.upsert({where:{year_gameId:{year,gameId:e.gameId}},create:{year,gameId:e.gameId,priority:e.priority,estimatedHours:e.estimatedHours,notes:e.notes,matchSnapshot:e.matchSnapshot,position:(max._max.position??0)+1},update:{removedAt:null,addedAt:new Date(),priority:e.priority,month:null,estimatedHours:e.estimatedHours,notes:e.notes,position:(max._max.position??0)+1}});await tx.gamePlanEntry.update({where:{id},data:{removedAt:new Date()}});});refresh();
+ await prisma.$transaction(async tx=>{const e=await tx.gamePlanEntry.findUniqueOrThrow({where:{id}});const year=yearSchema.parse(e.year+1);if(e.removedAt)return;await tx.gamePlan.upsert({where:{year},create:{year},update:{}});const max=await tx.gamePlanEntry.aggregate({where:{year,removedAt:null},_max:{position:true}});const existing=await tx.gamePlanEntry.findUnique({where:{year_gameId:{year,gameId:e.gameId}}});if(existing&&!existing.removedAt)throw new Error('Game already in next year');await tx.gamePlanEntry.upsert({where:{year_gameId:{year,gameId:e.gameId}},create:{year,gameId:e.gameId,priority:e.priority,estimatedHours:e.estimatedHours,notes:e.notes,position:(max._max.position??0)+1},update:{removedAt:null,addedAt:new Date(),priority:e.priority,month:null,estimatedHours:e.estimatedHours,notes:e.notes,position:(max._max.position??0)+1}});await tx.gamePlanEntry.update({where:{id},data:{removedAt:new Date()}});});refresh();
 }

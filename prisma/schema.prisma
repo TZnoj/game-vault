@@ -291,3 +291,40 @@ model PlannerCommitmentEvent {
   occurredAt DateTime @default(now())
   @@index([year, gameId, occurredAt])
 }
+
+model MRDisc {
+  id Int @id @default(autoincrement())
+  sourceKey String? @unique
+  kind String
+  title String
+  artist String @default("")
+  albumCode String @default("")
+  platform String @default("")
+  discNumber Int @default(1)
+  media String @default("Unknown")
+  notes String @default("")
+  results MRResult[]
+}
+
+model MRMonster {
+  id Int @id @default(autoincrement())
+  game String
+  name String
+  mainBreed String
+  subBreed String
+  imageUrl String @default("")
+  results MRResult[]
+  @@unique([game, name, mainBreed, subBreed])
+}
+
+model MRResult {
+  id Int @id @default(autoincrement())
+  discId Int
+  game String
+  status String
+  monsterId Int?
+  notes String @default("")
+  disc MRDisc @relation(fields: [discId], references: [id], onDelete: Cascade)
+  monster MRMonster? @relation(fields: [monsterId], references: [id], onDelete: Restrict)
+  @@unique([discId, game])
+}

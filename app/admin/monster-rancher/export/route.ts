@@ -1,0 +1,5 @@
+import { prisma } from "@/lib/prisma";
+import { getIsAdmin } from "@/lib/adminAuth";
+export const dynamic="force-dynamic";
+const cell=(v:unknown)=>{let s=String(v??"");if(/^[=+\-@\t\r]/.test(s))s="'"+s;return '"'+s.replaceAll('"','""')+'"';};
+export async function GET(){if(!(await getIsAdmin()))return new Response("Unauthorized",{status:403});const discs=await prisma.mRDisc.findMany({include:{results:{include:{monster:true}}}});const rows:unknown[][]=[["kind","title","artist","albumCode","platform","discNumber","media","discNotes","game","status","monster","mainBreed","subBreed","resultNotes"]];for(const d of discs)for(const g of ["MR1","MR2","MR3","MR4","EVO"]){const r=d.results.find(x=>x.game===g);rows.push([d.kind,d.title,d.artist,d.albumCode,d.platform,d.discNumber,d.media,d.notes,g,r?.status||"Untested",r?.monster?.name,r?.monster?.mainBreed,r?.monster?.subBreed,r?.notes]);}return new Response(rows.map(r=>r.map(cell).join(",")).join("\r\n"),{headers:{"Content-Type":"text/csv; charset=utf-8","Content-Disposition":"attachment; filename=monster-rancher-discs.csv","Cache-Control":"no-store"}});}

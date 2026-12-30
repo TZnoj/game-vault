@@ -1,0 +1,2900 @@
+[
+  {
+    "sourceKey": "copy:62:1",
+    "kind": "Game",
+    "title": "Baten Kaitos: Eternal Wings and the Lost Ocean",
+    "platform": "GameCube",
+    "discNumber": 1,
+    "media": "MiniDVD",
+    "notes": "Candidate; verify physical copy, edition and disc count."
+  },
+  {
+    "sourceKey": "copy:63:1",
+    "kind": "Game",
+    "title": "Billy Hatcher and the Giant Egg",
+    "platform": "GameCube",
+    "discNumber": 1,
+    "media": "MiniDVD",
+    "notes": "Candidate; verify physical copy, edition and disc count."
+  },
+  {
+    "sourceKey": "copy:354:1",
+    "kind": "Game",
+    "title": "Custom Robo",
+    "platform": "GameCube",
+    "discNumber": 1,
+    "media": "MiniDVD",
+    "notes": "Candidate; verify physical copy, edition and disc count."
+  },
+  {
+    "sourceKey": "copy:66:1",
+    "kind": "Game",
+    "title": "Digimon World 4",
+    "platform": "GameCube",
+    "discNumber": 1,
+    "media": "MiniDVD",
+    "notes": "Candidate; verify physical copy, edition and disc count."
+  },
+  {
+    "sourceKey": "copy:16:1",
+    "kind": "Game",
+    "title": "Eternal Darkness: Sanity's Requiem",
+    "platform": "GameCube",
+    "discNumber": 1,
+    "media": "MiniDVD",
+    "notes": "Candidate; verify physical copy, edition and disc count."
+  },
+  {
+    "sourceKey": "copy:68:1",
+    "kind": "Game",
+    "title": "Final Fantasy Crystal Chronicles",
+    "platform": "GameCube",
+    "discNumber": 1,
+    "media": "MiniDVD",
+    "notes": "Candidate; verify physical copy, edition and disc count."
+  },
+  {
+    "sourceKey": "copy:20:1",
+    "kind": "Game",
+    "title": "Fire Emblem: Path of Radiance",
+    "platform": "GameCube",
+    "discNumber": 1,
+    "media": "MiniDVD",
+    "notes": "Candidate; verify physical copy, edition and disc count."
+  },
+  {
+    "sourceKey": "copy:69:1",
+    "kind": "Game",
+    "title": "Gauntlet: Dark Legacy",
+    "platform": "GameCube",
+    "discNumber": 1,
+    "media": "MiniDVD",
+    "notes": "Candidate; verify physical copy, edition and disc count."
+  },
+  {
+    "sourceKey": "copy:70:1",
+    "kind": "Game",
+    "title": "Kirby Air Ride",
+    "platform": "GameCube",
+    "discNumber": 1,
+    "media": "MiniDVD",
+    "notes": "Candidate; verify physical copy, edition and disc count."
+  },
+  {
+    "sourceKey": "copy:87:1",
+    "kind": "Game",
+    "title": "Legend of Zelda: Four Swords Adventures",
+    "platform": "GameCube",
+    "discNumber": 1,
+    "media": "MiniDVD",
+    "notes": "Candidate; verify physical copy, edition and disc count."
+  },
+  {
+    "sourceKey": "copy:88:1",
+    "kind": "Game",
+    "title": "Legend of Zelda: The Wind Waker",
+    "platform": "GameCube",
+    "discNumber": 1,
+    "media": "MiniDVD",
+    "notes": "Candidate; verify physical copy, edition and disc count."
+  },
+  {
+    "sourceKey": "copy:89:1",
+    "kind": "Game",
+    "title": "Legend of Zelda: Twilight Princess",
+    "platform": "GameCube",
+    "discNumber": 1,
+    "media": "MiniDVD",
+    "notes": "Candidate; verify physical copy, edition and disc count."
+  },
+  {
+    "sourceKey": "copy:71:1",
+    "kind": "Game",
+    "title": "LEGO Star Wars II: The Original Trilogy",
+    "platform": "GameCube",
+    "discNumber": 1,
+    "media": "MiniDVD",
+    "notes": "Candidate; verify physical copy, edition and disc count."
+  },
+  {
+    "sourceKey": "copy:72:1",
+    "kind": "Game",
+    "title": "Lost Kingdoms",
+    "platform": "GameCube",
+    "discNumber": 1,
+    "media": "MiniDVD",
+    "notes": "Candidate; verify physical copy, edition and disc count."
+  },
+  {
+    "sourceKey": "copy:73:1",
+    "kind": "Game",
+    "title": "Mario Kart: Double Dash!!",
+    "platform": "GameCube",
+    "discNumber": 1,
+    "media": "MiniDVD",
+    "notes": "Candidate; verify physical copy, edition and disc count."
+  },
+  {
+    "sourceKey": "copy:74:1",
+    "kind": "Game",
+    "title": "Mario Party 4",
+    "platform": "GameCube",
+    "discNumber": 1,
+    "media": "MiniDVD",
+    "notes": "Candidate; verify physical copy, edition and disc count."
+  },
+  {
+    "sourceKey": "copy:75:1",
+    "kind": "Game",
+    "title": "Metroid Prime",
+    "platform": "GameCube",
+    "discNumber": 1,
+    "media": "MiniDVD",
+    "notes": "Candidate; verify physical copy, edition and disc count."
+  },
+  {
+    "sourceKey": "copy:76:1",
+    "kind": "Game",
+    "title": "Need for Speed: Hot Pursuit 2",
+    "platform": "GameCube",
+    "discNumber": 1,
+    "media": "MiniDVD",
+    "notes": "Candidate; verify physical copy, edition and disc count."
+  },
+  {
+    "sourceKey": "copy:77:1",
+    "kind": "Game",
+    "title": "Paper Mario: The Thousand-Year Door",
+    "platform": "GameCube",
+    "discNumber": 1,
+    "media": "MiniDVD",
+    "notes": "Candidate; verify physical copy, edition and disc count."
+  },
+  {
+    "sourceKey": "copy:78:1",
+    "kind": "Game",
+    "title": "Pikmin 2",
+    "platform": "GameCube",
+    "discNumber": 1,
+    "media": "MiniDVD",
+    "notes": "Candidate; verify physical copy, edition and disc count."
+  },
+  {
+    "sourceKey": "copy:79:1",
+    "kind": "Game",
+    "title": "Pokémon Colosseum",
+    "platform": "GameCube",
+    "discNumber": 1,
+    "media": "MiniDVD",
+    "notes": "Candidate; verify physical copy, edition and disc count."
+  },
+  {
+    "sourceKey": "copy:80:1",
+    "kind": "Game",
+    "title": "Pokémon XD - Gale of Darkness",
+    "platform": "GameCube",
+    "discNumber": 1,
+    "media": "MiniDVD",
+    "notes": "Candidate; verify physical copy, edition and disc count."
+  },
+  {
+    "sourceKey": "copy:81:1",
+    "kind": "Game",
+    "title": "Resident Evil",
+    "platform": "GameCube",
+    "discNumber": 1,
+    "media": "MiniDVD",
+    "notes": "Candidate; verify physical copy, edition and disc count."
+  },
+  {
+    "sourceKey": "copy:90:1",
+    "kind": "Game",
+    "title": "Simpsons: Hit & Run",
+    "platform": "GameCube",
+    "discNumber": 1,
+    "media": "MiniDVD",
+    "notes": "Candidate; verify physical copy, edition and disc count."
+  },
+  {
+    "sourceKey": "copy:82:1",
+    "kind": "Game",
+    "title": "Sonic Adventure 2 Battle",
+    "platform": "GameCube",
+    "discNumber": 1,
+    "media": "MiniDVD",
+    "notes": "Candidate; verify physical copy, edition and disc count."
+  },
+  {
+    "sourceKey": "copy:83:1",
+    "kind": "Game",
+    "title": "SoulCalibur II",
+    "platform": "GameCube",
+    "discNumber": 1,
+    "media": "MiniDVD",
+    "notes": "Candidate; verify physical copy, edition and disc count."
+  },
+  {
+    "sourceKey": "copy:84:1",
+    "kind": "Game",
+    "title": "SSX On Tour",
+    "platform": "GameCube",
+    "discNumber": 1,
+    "media": "MiniDVD",
+    "notes": "Candidate; verify physical copy, edition and disc count."
+  },
+  {
+    "sourceKey": "copy:85:1",
+    "kind": "Game",
+    "title": "Super Smash Bros. Melee",
+    "platform": "GameCube",
+    "discNumber": 1,
+    "media": "MiniDVD",
+    "notes": "Candidate; verify physical copy, edition and disc count."
+  },
+  {
+    "sourceKey": "copy:86:1",
+    "kind": "Game",
+    "title": "Tales of Symphonia",
+    "platform": "GameCube",
+    "discNumber": 1,
+    "media": "MiniDVD",
+    "notes": "Candidate; verify physical copy, edition and disc count."
+  },
+  {
+    "sourceKey": "copy:91:1",
+    "kind": "Game",
+    "title": "Yu-Gi-Oh! The Falsebound Kingdom",
+    "platform": "GameCube",
+    "discNumber": 1,
+    "media": "MiniDVD",
+    "notes": "Candidate; verify physical copy, edition and disc count."
+  },
+  {
+    "sourceKey": "copy:347:1",
+    "kind": "Game",
+    "title": "Azure Dreams",
+    "platform": "PS1",
+    "discNumber": 1,
+    "media": "CD-ROM",
+    "notes": "Candidate; verify physical copy, edition and disc count."
+  },
+  {
+    "sourceKey": "copy:138:1",
+    "kind": "Game",
+    "title": "Bushido Blade 2",
+    "platform": "PS1",
+    "discNumber": 1,
+    "media": "CD-ROM",
+    "notes": "Candidate; verify physical copy, edition and disc count."
+  },
+  {
+    "sourceKey": "copy:139:1",
+    "kind": "Game",
+    "title": "Chrono Cross",
+    "platform": "PS1",
+    "discNumber": 1,
+    "media": "CD-ROM",
+    "notes": "Candidate; verify physical copy, edition and disc count."
+  },
+  {
+    "sourceKey": "copy:139:2",
+    "kind": "Game",
+    "title": "Chrono Cross",
+    "platform": "PS1",
+    "discNumber": 2,
+    "media": "CD-ROM",
+    "notes": "Candidate; verify physical copy, edition and disc count."
+  },
+  {
+    "sourceKey": "copy:140:1",
+    "kind": "Game",
+    "title": "Digimon World 2",
+    "platform": "PS1",
+    "discNumber": 1,
+    "media": "CD-ROM",
+    "notes": "Candidate; verify physical copy, edition and disc count."
+  },
+  {
+    "sourceKey": "copy:141:1",
+    "kind": "Game",
+    "title": "Eternal Eyes",
+    "platform": "PS1",
+    "discNumber": 1,
+    "media": "CD-ROM",
+    "notes": "Candidate; verify physical copy, edition and disc count."
+  },
+  {
+    "sourceKey": "copy:142:1",
+    "kind": "Game",
+    "title": "Final Fantasy IX",
+    "platform": "PS1",
+    "discNumber": 1,
+    "media": "CD-ROM",
+    "notes": "Candidate; verify physical copy, edition and disc count."
+  },
+  {
+    "sourceKey": "copy:142:2",
+    "kind": "Game",
+    "title": "Final Fantasy IX",
+    "platform": "PS1",
+    "discNumber": 2,
+    "media": "CD-ROM",
+    "notes": "Candidate; verify physical copy, edition and disc count."
+  },
+  {
+    "sourceKey": "copy:142:3",
+    "kind": "Game",
+    "title": "Final Fantasy IX",
+    "platform": "PS1",
+    "discNumber": 3,
+    "media": "CD-ROM",
+    "notes": "Candidate; verify physical copy, edition and disc count."
+  },
+  {
+    "sourceKey": "copy:142:4",
+    "kind": "Game",
+    "title": "Final Fantasy IX",
+    "platform": "PS1",
+    "discNumber": 4,
+    "media": "CD-ROM",
+    "notes": "Candidate; verify physical copy, edition and disc count."
+  },
+  {
+    "sourceKey": "copy:143:1",
+    "kind": "Game",
+    "title": "Final Fantasy Tactics",
+    "platform": "PS1",
+    "discNumber": 1,
+    "media": "CD-ROM",
+    "notes": "Candidate; verify physical copy, edition and disc count."
+  },
+  {
+    "sourceKey": "copy:1:1",
+    "kind": "Game",
+    "title": "Final Fantasy VII",
+    "platform": "PS1",
+    "discNumber": 1,
+    "media": "CD-ROM",
+    "notes": "Candidate; verify physical copy, edition and disc count."
+  },
+  {
+    "sourceKey": "copy:1:2",
+    "kind": "Game",
+    "title": "Final Fantasy VII",
+    "platform": "PS1",
+    "discNumber": 2,
+    "media": "CD-ROM",
+    "notes": "Candidate; verify physical copy, edition and disc count."
+  },
+  {
+    "sourceKey": "copy:1:3",
+    "kind": "Game",
+    "title": "Final Fantasy VII",
+    "platform": "PS1",
+    "discNumber": 3,
+    "media": "CD-ROM",
+    "notes": "Candidate; verify physical copy, edition and disc count."
+  },
+  {
+    "sourceKey": "copy:145:1",
+    "kind": "Game",
+    "title": "Final Fantasy VIII",
+    "platform": "PS1",
+    "discNumber": 1,
+    "media": "CD-ROM",
+    "notes": "Candidate; verify physical copy, edition and disc count."
+  },
+  {
+    "sourceKey": "copy:145:2",
+    "kind": "Game",
+    "title": "Final Fantasy VIII",
+    "platform": "PS1",
+    "discNumber": 2,
+    "media": "CD-ROM",
+    "notes": "Candidate; verify physical copy, edition and disc count."
+  },
+  {
+    "sourceKey": "copy:145:3",
+    "kind": "Game",
+    "title": "Final Fantasy VIII",
+    "platform": "PS1",
+    "discNumber": 3,
+    "media": "CD-ROM",
+    "notes": "Candidate; verify physical copy, edition and disc count."
+  },
+  {
+    "sourceKey": "copy:145:4",
+    "kind": "Game",
+    "title": "Final Fantasy VIII",
+    "platform": "PS1",
+    "discNumber": 4,
+    "media": "CD-ROM",
+    "notes": "Candidate; verify physical copy, edition and disc count."
+  },
+  {
+    "sourceKey": "copy:146:1",
+    "kind": "Game",
+    "title": "Galerians",
+    "platform": "PS1",
+    "discNumber": 1,
+    "media": "CD-ROM",
+    "notes": "Candidate; verify physical copy, edition and disc count."
+  },
+  {
+    "sourceKey": "copy:146:2",
+    "kind": "Game",
+    "title": "Galerians",
+    "platform": "PS1",
+    "discNumber": 2,
+    "media": "CD-ROM",
+    "notes": "Candidate; verify physical copy, edition and disc count."
+  },
+  {
+    "sourceKey": "copy:146:3",
+    "kind": "Game",
+    "title": "Galerians",
+    "platform": "PS1",
+    "discNumber": 3,
+    "media": "CD-ROM",
+    "notes": "Candidate; verify physical copy, edition and disc count."
+  },
+  {
+    "sourceKey": "copy:147:1",
+    "kind": "Game",
+    "title": "Grandia",
+    "platform": "PS1",
+    "discNumber": 1,
+    "media": "CD-ROM",
+    "notes": "Candidate; verify physical copy, edition and disc count."
+  },
+  {
+    "sourceKey": "copy:147:2",
+    "kind": "Game",
+    "title": "Grandia",
+    "platform": "PS1",
+    "discNumber": 2,
+    "media": "CD-ROM",
+    "notes": "Candidate; verify physical copy, edition and disc count."
+  },
+  {
+    "sourceKey": "copy:148:1",
+    "kind": "Game",
+    "title": "Jade Cocoon: Story of the Tamamayu",
+    "platform": "PS1",
+    "discNumber": 1,
+    "media": "CD-ROM",
+    "notes": "Candidate; verify physical copy, edition and disc count."
+  },
+  {
+    "sourceKey": "copy:149:1",
+    "kind": "Game",
+    "title": "Koudelka",
+    "platform": "PS1",
+    "discNumber": 1,
+    "media": "CD-ROM",
+    "notes": "Candidate; verify physical copy, edition and disc count."
+  },
+  {
+    "sourceKey": "copy:149:2",
+    "kind": "Game",
+    "title": "Koudelka",
+    "platform": "PS1",
+    "discNumber": 2,
+    "media": "CD-ROM",
+    "notes": "Candidate; verify physical copy, edition and disc count."
+  },
+  {
+    "sourceKey": "copy:149:3",
+    "kind": "Game",
+    "title": "Koudelka",
+    "platform": "PS1",
+    "discNumber": 3,
+    "media": "CD-ROM",
+    "notes": "Candidate; verify physical copy, edition and disc count."
+  },
+  {
+    "sourceKey": "copy:149:4",
+    "kind": "Game",
+    "title": "Koudelka",
+    "platform": "PS1",
+    "discNumber": 4,
+    "media": "CD-ROM",
+    "notes": "Candidate; verify physical copy, edition and disc count."
+  },
+  {
+    "sourceKey": "copy:164:1",
+    "kind": "Game",
+    "title": "Legend of Dragoon",
+    "platform": "PS1",
+    "discNumber": 1,
+    "media": "CD-ROM",
+    "notes": "Candidate; verify physical copy, edition and disc count."
+  },
+  {
+    "sourceKey": "copy:164:2",
+    "kind": "Game",
+    "title": "Legend of Dragoon",
+    "platform": "PS1",
+    "discNumber": 2,
+    "media": "CD-ROM",
+    "notes": "Candidate; verify physical copy, edition and disc count."
+  },
+  {
+    "sourceKey": "copy:164:3",
+    "kind": "Game",
+    "title": "Legend of Dragoon",
+    "platform": "PS1",
+    "discNumber": 3,
+    "media": "CD-ROM",
+    "notes": "Candidate; verify physical copy, edition and disc count."
+  },
+  {
+    "sourceKey": "copy:164:4",
+    "kind": "Game",
+    "title": "Legend of Dragoon",
+    "platform": "PS1",
+    "discNumber": 4,
+    "media": "CD-ROM",
+    "notes": "Candidate; verify physical copy, edition and disc count."
+  },
+  {
+    "sourceKey": "copy:150:1",
+    "kind": "Game",
+    "title": "Lunar 2: Eternal Blue Complete: Collector's Edition",
+    "platform": "PS1",
+    "discNumber": 1,
+    "media": "CD-ROM",
+    "notes": "Candidate; verify physical copy, edition and disc count."
+  },
+  {
+    "sourceKey": "copy:150:2",
+    "kind": "Game",
+    "title": "Lunar 2: Eternal Blue Complete: Collector's Edition",
+    "platform": "PS1",
+    "discNumber": 2,
+    "media": "CD-ROM",
+    "notes": "Candidate; verify physical copy, edition and disc count."
+  },
+  {
+    "sourceKey": "copy:150:3",
+    "kind": "Game",
+    "title": "Lunar 2: Eternal Blue Complete: Collector's Edition",
+    "platform": "PS1",
+    "discNumber": 3,
+    "media": "CD-ROM",
+    "notes": "Candidate; verify physical copy, edition and disc count."
+  },
+  {
+    "sourceKey": "copy:151:1",
+    "kind": "Game",
+    "title": "Lunar Silver Star Story Complete",
+    "platform": "PS1",
+    "discNumber": 1,
+    "media": "CD-ROM",
+    "notes": "Candidate; verify physical copy, edition and disc count."
+  },
+  {
+    "sourceKey": "copy:151:2",
+    "kind": "Game",
+    "title": "Lunar Silver Star Story Complete",
+    "platform": "PS1",
+    "discNumber": 2,
+    "media": "CD-ROM",
+    "notes": "Candidate; verify physical copy, edition and disc count."
+  },
+  {
+    "sourceKey": "copy:152:1",
+    "kind": "Game",
+    "title": "Monster Rancher",
+    "platform": "PS1",
+    "discNumber": 1,
+    "media": "CD-ROM",
+    "notes": "Candidate; verify physical copy, edition and disc count."
+  },
+  {
+    "sourceKey": "copy:153:1",
+    "kind": "Game",
+    "title": "Monster Rancher 2",
+    "platform": "PS1",
+    "discNumber": 1,
+    "media": "CD-ROM",
+    "notes": "Candidate; verify physical copy, edition and disc count."
+  },
+  {
+    "sourceKey": "copy:154:1",
+    "kind": "Game",
+    "title": "Monster Rancher Battle Card: Episode II",
+    "platform": "PS1",
+    "discNumber": 1,
+    "media": "CD-ROM",
+    "notes": "Candidate; verify physical copy, edition and disc count."
+  },
+  {
+    "sourceKey": "copy:155:1",
+    "kind": "Game",
+    "title": "Parasite Eve",
+    "platform": "PS1",
+    "discNumber": 1,
+    "media": "CD-ROM",
+    "notes": "Candidate; verify physical copy, edition and disc count."
+  },
+  {
+    "sourceKey": "copy:155:2",
+    "kind": "Game",
+    "title": "Parasite Eve",
+    "platform": "PS1",
+    "discNumber": 2,
+    "media": "CD-ROM",
+    "notes": "Candidate; verify physical copy, edition and disc count."
+  },
+  {
+    "sourceKey": "copy:156:1",
+    "kind": "Game",
+    "title": "Parasite Eve II",
+    "platform": "PS1",
+    "discNumber": 1,
+    "media": "CD-ROM",
+    "notes": "Candidate; verify physical copy, edition and disc count."
+  },
+  {
+    "sourceKey": "copy:156:2",
+    "kind": "Game",
+    "title": "Parasite Eve II",
+    "platform": "PS1",
+    "discNumber": 2,
+    "media": "CD-ROM",
+    "notes": "Candidate; verify physical copy, edition and disc count."
+  },
+  {
+    "sourceKey": "copy:157:1",
+    "kind": "Game",
+    "title": "Resident Evil 2",
+    "platform": "PS1",
+    "discNumber": 1,
+    "media": "CD-ROM",
+    "notes": "Candidate; verify physical copy, edition and disc count."
+  },
+  {
+    "sourceKey": "copy:157:2",
+    "kind": "Game",
+    "title": "Resident Evil 2",
+    "platform": "PS1",
+    "discNumber": 2,
+    "media": "CD-ROM",
+    "notes": "Candidate; verify physical copy, edition and disc count."
+  },
+  {
+    "sourceKey": "copy:158:1",
+    "kind": "Game",
+    "title": "Resident Evil 3: Nemesis",
+    "platform": "PS1",
+    "discNumber": 1,
+    "media": "CD-ROM",
+    "notes": "Candidate; verify physical copy, edition and disc count."
+  },
+  {
+    "sourceKey": "copy:159:1",
+    "kind": "Game",
+    "title": "Resident Evil Director's Cut",
+    "platform": "PS1",
+    "discNumber": 1,
+    "media": "CD-ROM",
+    "notes": "Candidate; verify physical copy, edition and disc count."
+  },
+  {
+    "sourceKey": "copy:160:1",
+    "kind": "Game",
+    "title": "Riven: The Sequel To Myst",
+    "platform": "PS1",
+    "discNumber": 1,
+    "media": "CD-ROM",
+    "notes": "Candidate; verify physical copy, edition and disc count."
+  },
+  {
+    "sourceKey": "copy:160:2",
+    "kind": "Game",
+    "title": "Riven: The Sequel To Myst",
+    "platform": "PS1",
+    "discNumber": 2,
+    "media": "CD-ROM",
+    "notes": "Candidate; verify physical copy, edition and disc count."
+  },
+  {
+    "sourceKey": "copy:160:3",
+    "kind": "Game",
+    "title": "Riven: The Sequel To Myst",
+    "platform": "PS1",
+    "discNumber": 3,
+    "media": "CD-ROM",
+    "notes": "Candidate; verify physical copy, edition and disc count."
+  },
+  {
+    "sourceKey": "copy:160:4",
+    "kind": "Game",
+    "title": "Riven: The Sequel To Myst",
+    "platform": "PS1",
+    "discNumber": 4,
+    "media": "CD-ROM",
+    "notes": "Candidate; verify physical copy, edition and disc count."
+  },
+  {
+    "sourceKey": "copy:160:5",
+    "kind": "Game",
+    "title": "Riven: The Sequel To Myst",
+    "platform": "PS1",
+    "discNumber": 5,
+    "media": "CD-ROM",
+    "notes": "Candidate; verify physical copy, edition and disc count."
+  },
+  {
+    "sourceKey": "copy:161:1",
+    "kind": "Game",
+    "title": "Saiyuki: Journey West",
+    "platform": "PS1",
+    "discNumber": 1,
+    "media": "CD-ROM",
+    "notes": "Candidate; verify physical copy, edition and disc count."
+  },
+  {
+    "sourceKey": "copy:162:1",
+    "kind": "Game",
+    "title": "Silent Hill",
+    "platform": "PS1",
+    "discNumber": 1,
+    "media": "CD-ROM",
+    "notes": "Candidate; verify physical copy, edition and disc count."
+  },
+  {
+    "sourceKey": "copy:163:1",
+    "kind": "Game",
+    "title": "Star Ocean: The Second Story",
+    "platform": "PS1",
+    "discNumber": 1,
+    "media": "CD-ROM",
+    "notes": "Candidate; verify physical copy, edition and disc count."
+  },
+  {
+    "sourceKey": "copy:163:2",
+    "kind": "Game",
+    "title": "Star Ocean: The Second Story",
+    "platform": "PS1",
+    "discNumber": 2,
+    "media": "CD-ROM",
+    "notes": "Candidate; verify physical copy, edition and disc count."
+  },
+  {
+    "sourceKey": "copy:165:1",
+    "kind": "Game",
+    "title": "Vagrant Story",
+    "platform": "PS1",
+    "discNumber": 1,
+    "media": "CD-ROM",
+    "notes": "Candidate; verify physical copy, edition and disc count."
+  },
+  {
+    "sourceKey": "copy:351:1",
+    "kind": "Game",
+    "title": "Vandal Hearts",
+    "platform": "PS1",
+    "discNumber": 1,
+    "media": "CD-ROM",
+    "notes": "Candidate; verify physical copy, edition and disc count."
+  },
+  {
+    "sourceKey": "copy:166:1",
+    "kind": "Game",
+    "title": "Wild Arms 2",
+    "platform": "PS1",
+    "discNumber": 1,
+    "media": "CD-ROM",
+    "notes": "Candidate; verify physical copy, edition and disc count."
+  },
+  {
+    "sourceKey": "copy:166:2",
+    "kind": "Game",
+    "title": "Wild Arms 2",
+    "platform": "PS1",
+    "discNumber": 2,
+    "media": "CD-ROM",
+    "notes": "Candidate; verify physical copy, edition and disc count."
+  },
+  {
+    "sourceKey": "copy:167:1",
+    "kind": "Game",
+    "title": "Xenogears",
+    "platform": "PS1",
+    "discNumber": 1,
+    "media": "CD-ROM",
+    "notes": "Candidate; verify physical copy, edition and disc count."
+  },
+  {
+    "sourceKey": "copy:167:2",
+    "kind": "Game",
+    "title": "Xenogears",
+    "platform": "PS1",
+    "discNumber": 2,
+    "media": "CD-ROM",
+    "notes": "Candidate; verify physical copy, edition and disc count."
+  },
+  {
+    "sourceKey": "copy:168:1",
+    "kind": "Game",
+    "title": "Yu-Gi-Oh! Forbidden Memories",
+    "platform": "PS1",
+    "discNumber": 1,
+    "media": "CD-ROM",
+    "notes": "Candidate; verify physical copy, edition and disc count."
+  },
+  {
+    "sourceKey": "copy:169:1",
+    "kind": "Game",
+    "title": ".Hack//G.U. Vol. 1: Rebirth",
+    "platform": "PS2",
+    "discNumber": 1,
+    "media": "Unknown",
+    "notes": "Candidate; verify physical copy, edition and disc count."
+  },
+  {
+    "sourceKey": "copy:170:1",
+    "kind": "Game",
+    "title": ".Hack//G.U. Vol. 2: Reminisce",
+    "platform": "PS2",
+    "discNumber": 1,
+    "media": "Unknown",
+    "notes": "Candidate; verify physical copy, edition and disc count."
+  },
+  {
+    "sourceKey": "copy:171:1",
+    "kind": "Game",
+    "title": ".Hack//G.U. Vol. 3: Redemption",
+    "platform": "PS2",
+    "discNumber": 1,
+    "media": "Unknown",
+    "notes": "Candidate; verify physical copy, edition and disc count."
+  },
+  {
+    "sourceKey": "copy:172:1",
+    "kind": "Game",
+    "title": ".hack//Infection",
+    "platform": "PS2",
+    "discNumber": 1,
+    "media": "Unknown",
+    "notes": "Candidate; verify physical copy, edition and disc count."
+  },
+  {
+    "sourceKey": "copy:173:1",
+    "kind": "Game",
+    "title": ".hack//Mutation",
+    "platform": "PS2",
+    "discNumber": 1,
+    "media": "Unknown",
+    "notes": "Candidate; verify physical copy, edition and disc count."
+  },
+  {
+    "sourceKey": "copy:174:1",
+    "kind": "Game",
+    "title": ".hack//Outbreak",
+    "platform": "PS2",
+    "discNumber": 1,
+    "media": "Unknown",
+    "notes": "Candidate; verify physical copy, edition and disc count."
+  },
+  {
+    "sourceKey": "copy:175:1",
+    "kind": "Game",
+    "title": ".hack//Quarantine",
+    "platform": "PS2",
+    "discNumber": 1,
+    "media": "Unknown",
+    "notes": "Candidate; verify physical copy, edition and disc count."
+  },
+  {
+    "sourceKey": "copy:176:1",
+    "kind": "Game",
+    "title": "Ape Escape 3",
+    "platform": "PS2",
+    "discNumber": 1,
+    "media": "Unknown",
+    "notes": "Candidate; verify physical copy, edition and disc count."
+  },
+  {
+    "sourceKey": "copy:177:1",
+    "kind": "Game",
+    "title": "Ar tonelico II: Melody of Metafalica",
+    "platform": "PS2",
+    "discNumber": 1,
+    "media": "Unknown",
+    "notes": "Candidate; verify physical copy, edition and disc count."
+  },
+  {
+    "sourceKey": "copy:178:1",
+    "kind": "Game",
+    "title": "Ar tonelico: Melody of Elemia",
+    "platform": "PS2",
+    "discNumber": 1,
+    "media": "Unknown",
+    "notes": "Candidate; verify physical copy, edition and disc count."
+  },
+  {
+    "sourceKey": "copy:179:1",
+    "kind": "Game",
+    "title": "Arc the Lad: End of Darkness",
+    "platform": "PS2",
+    "discNumber": 1,
+    "media": "Unknown",
+    "notes": "Candidate; verify physical copy, edition and disc count."
+  },
+  {
+    "sourceKey": "copy:180:1",
+    "kind": "Game",
+    "title": "Arc the Lad: Twilight of the Spirits",
+    "platform": "PS2",
+    "discNumber": 1,
+    "media": "Unknown",
+    "notes": "Candidate; verify physical copy, edition and disc count."
+  },
+  {
+    "sourceKey": "copy:181:1",
+    "kind": "Game",
+    "title": "Atelier Iris: Eternal Mana",
+    "platform": "PS2",
+    "discNumber": 1,
+    "media": "Unknown",
+    "notes": "Candidate; verify physical copy, edition and disc count."
+  },
+  {
+    "sourceKey": "copy:182:1",
+    "kind": "Game",
+    "title": "Baroque",
+    "platform": "PS2",
+    "discNumber": 1,
+    "media": "Unknown",
+    "notes": "Candidate; verify physical copy, edition and disc count."
+  },
+  {
+    "sourceKey": "copy:183:1",
+    "kind": "Game",
+    "title": "Beyond Good & Evil",
+    "platform": "PS2",
+    "discNumber": 1,
+    "media": "Unknown",
+    "notes": "Candidate; verify physical copy, edition and disc count."
+  },
+  {
+    "sourceKey": "copy:184:1",
+    "kind": "Game",
+    "title": "Breath of Fire: Dragon Quarter",
+    "platform": "PS2",
+    "discNumber": 1,
+    "media": "Unknown",
+    "notes": "Candidate; verify physical copy, edition and disc count."
+  },
+  {
+    "sourceKey": "copy:185:1",
+    "kind": "Game",
+    "title": "Bujingai: The Forsaken City",
+    "platform": "PS2",
+    "discNumber": 1,
+    "media": "Unknown",
+    "notes": "Candidate; verify physical copy, edition and disc count."
+  },
+  {
+    "sourceKey": "copy:186:1",
+    "kind": "Game",
+    "title": "Castlevania: Curse of Darkness",
+    "platform": "PS2",
+    "discNumber": 1,
+    "media": "Unknown",
+    "notes": "Candidate; verify physical copy, edition and disc count."
+  },
+  {
+    "sourceKey": "copy:187:1",
+    "kind": "Game",
+    "title": "Castlevania: Lament of Innocence",
+    "platform": "PS2",
+    "discNumber": 1,
+    "media": "Unknown",
+    "notes": "Candidate; verify physical copy, edition and disc count."
+  },
+  {
+    "sourceKey": "copy:188:1",
+    "kind": "Game",
+    "title": "Champions of Norrath",
+    "platform": "PS2",
+    "discNumber": 1,
+    "media": "Unknown",
+    "notes": "Candidate; verify physical copy, edition and disc count."
+  },
+  {
+    "sourceKey": "copy:189:1",
+    "kind": "Game",
+    "title": "Chaos Legion",
+    "platform": "PS2",
+    "discNumber": 1,
+    "media": "Unknown",
+    "notes": "Candidate; verify physical copy, edition and disc count."
+  },
+  {
+    "sourceKey": "copy:190:1",
+    "kind": "Game",
+    "title": "Chaos Wars",
+    "platform": "PS2",
+    "discNumber": 1,
+    "media": "Unknown",
+    "notes": "Candidate; verify physical copy, edition and disc count."
+  },
+  {
+    "sourceKey": "copy:191:1",
+    "kind": "Game",
+    "title": "Clock Tower 3",
+    "platform": "PS2",
+    "discNumber": 1,
+    "media": "Unknown",
+    "notes": "Candidate; verify physical copy, edition and disc count."
+  },
+  {
+    "sourceKey": "copy:192:1",
+    "kind": "Game",
+    "title": "Colosseum: Road to Freedom",
+    "platform": "PS2",
+    "discNumber": 1,
+    "media": "Unknown",
+    "notes": "Candidate; verify physical copy, edition and disc count."
+  },
+  {
+    "sourceKey": "copy:193:1",
+    "kind": "Game",
+    "title": "Crimson Tears",
+    "platform": "PS2",
+    "discNumber": 1,
+    "media": "Unknown",
+    "notes": "Candidate; verify physical copy, edition and disc count."
+  },
+  {
+    "sourceKey": "copy:195:1",
+    "kind": "Game",
+    "title": "Dark Cloud",
+    "platform": "PS2",
+    "discNumber": 1,
+    "media": "Unknown",
+    "notes": "Candidate; verify physical copy, edition and disc count."
+  },
+  {
+    "sourceKey": "copy:194:1",
+    "kind": "Game",
+    "title": "Dark Cloud 2",
+    "platform": "PS2",
+    "discNumber": 1,
+    "media": "Unknown",
+    "notes": "Candidate; verify physical copy, edition and disc count."
+  },
+  {
+    "sourceKey": "copy:196:1",
+    "kind": "Game",
+    "title": "Darkwatch",
+    "platform": "PS2",
+    "discNumber": 1,
+    "media": "Unknown",
+    "notes": "Candidate; verify physical copy, edition and disc count."
+  },
+  {
+    "sourceKey": "copy:197:1",
+    "kind": "Game",
+    "title": "Devil May Cry",
+    "platform": "PS2",
+    "discNumber": 1,
+    "media": "Unknown",
+    "notes": "Candidate; verify physical copy, edition and disc count."
+  },
+  {
+    "sourceKey": "copy:198:1",
+    "kind": "Game",
+    "title": "Devil May Cry 2",
+    "platform": "PS2",
+    "discNumber": 1,
+    "media": "Unknown",
+    "notes": "Candidate; verify physical copy, edition and disc count."
+  },
+  {
+    "sourceKey": "copy:198:2",
+    "kind": "Game",
+    "title": "Devil May Cry 2",
+    "platform": "PS2",
+    "discNumber": 2,
+    "media": "Unknown",
+    "notes": "Candidate; verify physical copy, edition and disc count."
+  },
+  {
+    "sourceKey": "copy:199:1",
+    "kind": "Game",
+    "title": "Devil May Cry 3: Dante's Awakening",
+    "platform": "PS2",
+    "discNumber": 1,
+    "media": "Unknown",
+    "notes": "Candidate; verify physical copy, edition and disc count."
+  },
+  {
+    "sourceKey": "copy:200:1",
+    "kind": "Game",
+    "title": "Dirge of Cerberus: Final Fantasy VII",
+    "platform": "PS2",
+    "discNumber": 1,
+    "media": "Unknown",
+    "notes": "Candidate; verify physical copy, edition and disc count."
+  },
+  {
+    "sourceKey": "copy:201:1",
+    "kind": "Game",
+    "title": "Disgaea 2: Cursed Memories",
+    "platform": "PS2",
+    "discNumber": 1,
+    "media": "Unknown",
+    "notes": "Candidate; verify physical copy, edition and disc count."
+  },
+  {
+    "sourceKey": "copy:202:1",
+    "kind": "Game",
+    "title": "Disgaea: Hour of Darkness",
+    "platform": "PS2",
+    "discNumber": 1,
+    "media": "Unknown",
+    "notes": "Candidate; verify physical copy, edition and disc count."
+  },
+  {
+    "sourceKey": "copy:203:1",
+    "kind": "Game",
+    "title": "Dragon Quest VIII: Journey of the Cursed King",
+    "platform": "PS2",
+    "discNumber": 1,
+    "media": "Unknown",
+    "notes": "Candidate; verify physical copy, edition and disc count."
+  },
+  {
+    "sourceKey": "copy:204:1",
+    "kind": "Game",
+    "title": "Drakan: The Ancients' Gates",
+    "platform": "PS2",
+    "discNumber": 1,
+    "media": "Unknown",
+    "notes": "Candidate; verify physical copy, edition and disc count."
+  },
+  {
+    "sourceKey": "copy:205:1",
+    "kind": "Game",
+    "title": "Dual Hearts",
+    "platform": "PS2",
+    "discNumber": 1,
+    "media": "Unknown",
+    "notes": "Candidate; verify physical copy, edition and disc count."
+  },
+  {
+    "sourceKey": "copy:206:1",
+    "kind": "Game",
+    "title": "Eternal Poison",
+    "platform": "PS2",
+    "discNumber": 1,
+    "media": "Unknown",
+    "notes": "Candidate; verify physical copy, edition and disc count."
+  },
+  {
+    "sourceKey": "copy:207:1",
+    "kind": "Game",
+    "title": "Eternal Ring",
+    "platform": "PS2",
+    "discNumber": 1,
+    "media": "Unknown",
+    "notes": "Candidate; verify physical copy, edition and disc count."
+  },
+  {
+    "sourceKey": "copy:208:1",
+    "kind": "Game",
+    "title": "Fantavision",
+    "platform": "PS2",
+    "discNumber": 1,
+    "media": "Unknown",
+    "notes": "Candidate; verify physical copy, edition and disc count."
+  },
+  {
+    "sourceKey": "copy:209:1",
+    "kind": "Game",
+    "title": "Fatal Frame",
+    "platform": "PS2",
+    "discNumber": 1,
+    "media": "Unknown",
+    "notes": "Candidate; verify physical copy, edition and disc count."
+  },
+  {
+    "sourceKey": "copy:210:1",
+    "kind": "Game",
+    "title": "Fatal Frame II: Crimson Butterfly",
+    "platform": "PS2",
+    "discNumber": 1,
+    "media": "Unknown",
+    "notes": "Candidate; verify physical copy, edition and disc count."
+  },
+  {
+    "sourceKey": "copy:211:1",
+    "kind": "Game",
+    "title": "Fatal Frame III: The Tormented",
+    "platform": "PS2",
+    "discNumber": 1,
+    "media": "Unknown",
+    "notes": "Candidate; verify physical copy, edition and disc count."
+  },
+  {
+    "sourceKey": "copy:212:1",
+    "kind": "Game",
+    "title": "Final Fantasy X",
+    "platform": "PS2",
+    "discNumber": 1,
+    "media": "Unknown",
+    "notes": "Candidate; verify physical copy, edition and disc count."
+  },
+  {
+    "sourceKey": "copy:213:1",
+    "kind": "Game",
+    "title": "Final Fantasy X-2",
+    "platform": "PS2",
+    "discNumber": 1,
+    "media": "Unknown",
+    "notes": "Candidate; verify physical copy, edition and disc count."
+  },
+  {
+    "sourceKey": "copy:214:1",
+    "kind": "Game",
+    "title": "Final Fantasy XII",
+    "platform": "PS2",
+    "discNumber": 1,
+    "media": "Unknown",
+    "notes": "Candidate; verify physical copy, edition and disc count."
+  },
+  {
+    "sourceKey": "copy:215:1",
+    "kind": "Game",
+    "title": "Finny The Fish & The Seven Waters",
+    "platform": "PS2",
+    "discNumber": 1,
+    "media": "Unknown",
+    "notes": "Candidate; verify physical copy, edition and disc count."
+  },
+  {
+    "sourceKey": "copy:360:1",
+    "kind": "Game",
+    "title": "Forever Kingdom",
+    "platform": "PS2",
+    "discNumber": 1,
+    "media": "Unknown",
+    "notes": "Candidate; verify physical copy, edition and disc count."
+  },
+  {
+    "sourceKey": "copy:216:1",
+    "kind": "Game",
+    "title": "Fullmetal Alchemist 2: Curse of the Crimson Elixir",
+    "platform": "PS2",
+    "discNumber": 1,
+    "media": "Unknown",
+    "notes": "Candidate; verify physical copy, edition and disc count."
+  },
+  {
+    "sourceKey": "copy:217:1",
+    "kind": "Game",
+    "title": "Gauntlet: Seven Sorrows",
+    "platform": "PS2",
+    "discNumber": 1,
+    "media": "Unknown",
+    "notes": "Candidate; verify physical copy, edition and disc count."
+  },
+  {
+    "sourceKey": "copy:218:1",
+    "kind": "Game",
+    "title": "Ghost in the Shell: Stand Alone Complex",
+    "platform": "PS2",
+    "discNumber": 1,
+    "media": "Unknown",
+    "notes": "Candidate; verify physical copy, edition and disc count."
+  },
+  {
+    "sourceKey": "copy:219:1",
+    "kind": "Game",
+    "title": "Gitaroo Man",
+    "platform": "PS2",
+    "discNumber": 1,
+    "media": "Unknown",
+    "notes": "Candidate; verify physical copy, edition and disc count."
+  },
+  {
+    "sourceKey": "copy:220:1",
+    "kind": "Game",
+    "title": "Gladius",
+    "platform": "PS2",
+    "discNumber": 1,
+    "media": "Unknown",
+    "notes": "Candidate; verify physical copy, edition and disc count."
+  },
+  {
+    "sourceKey": "copy:221:1",
+    "kind": "Game",
+    "title": "God Hand",
+    "platform": "PS2",
+    "discNumber": 1,
+    "media": "Unknown",
+    "notes": "Candidate; verify physical copy, edition and disc count."
+  },
+  {
+    "sourceKey": "copy:222:1",
+    "kind": "Game",
+    "title": "God of War",
+    "platform": "PS2",
+    "discNumber": 1,
+    "media": "Unknown",
+    "notes": "Candidate; verify physical copy, edition and disc count."
+  },
+  {
+    "sourceKey": "copy:223:1",
+    "kind": "Game",
+    "title": "Grandia II",
+    "platform": "PS2",
+    "discNumber": 1,
+    "media": "Unknown",
+    "notes": "Candidate; verify physical copy, edition and disc count."
+  },
+  {
+    "sourceKey": "copy:224:1",
+    "kind": "Game",
+    "title": "Grandia III",
+    "platform": "PS2",
+    "discNumber": 1,
+    "media": "Unknown",
+    "notes": "Candidate; verify physical copy, edition and disc count."
+  },
+  {
+    "sourceKey": "copy:224:2",
+    "kind": "Game",
+    "title": "Grandia III",
+    "platform": "PS2",
+    "discNumber": 2,
+    "media": "Unknown",
+    "notes": "Candidate; verify physical copy, edition and disc count."
+  },
+  {
+    "sourceKey": "copy:225:1",
+    "kind": "Game",
+    "title": "GrimGrimoire",
+    "platform": "PS2",
+    "discNumber": 1,
+    "media": "Unknown",
+    "notes": "Candidate; verify physical copy, edition and disc count."
+  },
+  {
+    "sourceKey": "copy:226:1",
+    "kind": "Game",
+    "title": "Growlanser Generations",
+    "platform": "PS2",
+    "discNumber": 1,
+    "media": "Unknown",
+    "notes": "Candidate; verify physical copy, edition and disc count."
+  },
+  {
+    "sourceKey": "copy:226:2",
+    "kind": "Game",
+    "title": "Growlanser Generations",
+    "platform": "PS2",
+    "discNumber": 2,
+    "media": "Unknown",
+    "notes": "Candidate; verify physical copy, edition and disc count."
+  },
+  {
+    "sourceKey": "copy:227:1",
+    "kind": "Game",
+    "title": "Growlanser: Heritage of War",
+    "platform": "PS2",
+    "discNumber": 1,
+    "media": "Unknown",
+    "notes": "Candidate; verify physical copy, edition and disc count."
+  },
+  {
+    "sourceKey": "copy:228:1",
+    "kind": "Game",
+    "title": "Guilty Gear Isuka",
+    "platform": "PS2",
+    "discNumber": 1,
+    "media": "Unknown",
+    "notes": "Candidate; verify physical copy, edition and disc count."
+  },
+  {
+    "sourceKey": "copy:229:1",
+    "kind": "Game",
+    "title": "Guilty Gear XX Accent Core Plus",
+    "platform": "PS2",
+    "discNumber": 1,
+    "media": "Unknown",
+    "notes": "Candidate; verify physical copy, edition and disc count."
+  },
+  {
+    "sourceKey": "copy:230:1",
+    "kind": "Game",
+    "title": "Heavenly Guardian",
+    "platform": "PS2",
+    "discNumber": 1,
+    "media": "Unknown",
+    "notes": "Candidate; verify physical copy, edition and disc count."
+  },
+  {
+    "sourceKey": "copy:231:1",
+    "kind": "Game",
+    "title": "ICO",
+    "platform": "PS2",
+    "discNumber": 1,
+    "media": "Unknown",
+    "notes": "Candidate; verify physical copy, edition and disc count."
+  },
+  {
+    "sourceKey": "copy:232:1",
+    "kind": "Game",
+    "title": "Indigo Prophecy",
+    "platform": "PS2",
+    "discNumber": 1,
+    "media": "Unknown",
+    "notes": "Candidate; verify physical copy, edition and disc count."
+  },
+  {
+    "sourceKey": "copy:233:1",
+    "kind": "Game",
+    "title": "Jade Cocoon 2",
+    "platform": "PS2",
+    "discNumber": 1,
+    "media": "Unknown",
+    "notes": "Candidate; verify physical copy, edition and disc count."
+  },
+  {
+    "sourceKey": "copy:234:1",
+    "kind": "Game",
+    "title": "Katamari Damacy",
+    "platform": "PS2",
+    "discNumber": 1,
+    "media": "Unknown",
+    "notes": "Candidate; verify physical copy, edition and disc count."
+  },
+  {
+    "sourceKey": "copy:235:1",
+    "kind": "Game",
+    "title": "Killer7",
+    "platform": "PS2",
+    "discNumber": 1,
+    "media": "Unknown",
+    "notes": "Candidate; verify physical copy, edition and disc count."
+  },
+  {
+    "sourceKey": "copy:236:1",
+    "kind": "Game",
+    "title": "Killzone",
+    "platform": "PS2",
+    "discNumber": 1,
+    "media": "Unknown",
+    "notes": "Candidate; verify physical copy, edition and disc count."
+  },
+  {
+    "sourceKey": "copy:237:1",
+    "kind": "Game",
+    "title": "Kingdom Hearts",
+    "platform": "PS2",
+    "discNumber": 1,
+    "media": "Unknown",
+    "notes": "Candidate; verify physical copy, edition and disc count."
+  },
+  {
+    "sourceKey": "copy:238:1",
+    "kind": "Game",
+    "title": "Kingdom Hearts II",
+    "platform": "PS2",
+    "discNumber": 1,
+    "media": "Unknown",
+    "notes": "Candidate; verify physical copy, edition and disc count."
+  },
+  {
+    "sourceKey": "copy:239:1",
+    "kind": "Game",
+    "title": "Kingdom Hearts Re:Chain of Memories",
+    "platform": "PS2",
+    "discNumber": 1,
+    "media": "Unknown",
+    "notes": "Candidate; verify physical copy, edition and disc count."
+  },
+  {
+    "sourceKey": "copy:240:1",
+    "kind": "Game",
+    "title": "Klonoa 2: Lunatea's Veil",
+    "platform": "PS2",
+    "discNumber": 1,
+    "media": "Unknown",
+    "notes": "Candidate; verify physical copy, edition and disc count."
+  },
+  {
+    "sourceKey": "copy:241:1",
+    "kind": "Game",
+    "title": "La Pucelle: Tactics",
+    "platform": "PS2",
+    "discNumber": 1,
+    "media": "Unknown",
+    "notes": "Candidate; verify physical copy, edition and disc count."
+  },
+  {
+    "sourceKey": "copy:242:1",
+    "kind": "Game",
+    "title": "Magna Carta: Tears of Blood",
+    "platform": "PS2",
+    "discNumber": 1,
+    "media": "Unknown",
+    "notes": "Candidate; verify physical copy, edition and disc count."
+  },
+  {
+    "sourceKey": "copy:243:1",
+    "kind": "Game",
+    "title": "Makai Kingdom: Chronicles of the Sacred Tome",
+    "platform": "PS2",
+    "discNumber": 1,
+    "media": "Unknown",
+    "notes": "Candidate; verify physical copy, edition and disc count."
+  },
+  {
+    "sourceKey": "copy:244:1",
+    "kind": "Game",
+    "title": "Mana Khemia 2: Fall of Alchemy",
+    "platform": "PS2",
+    "discNumber": 1,
+    "media": "Unknown",
+    "notes": "Candidate; verify physical copy, edition and disc count."
+  },
+  {
+    "sourceKey": "copy:245:1",
+    "kind": "Game",
+    "title": "Mana Khemia: Alchemists of Al-Revis",
+    "platform": "PS2",
+    "discNumber": 1,
+    "media": "Unknown",
+    "notes": "Candidate; verify physical copy, edition and disc count."
+  },
+  {
+    "sourceKey": "copy:246:1",
+    "kind": "Game",
+    "title": "Metal Gear Solid",
+    "platform": "PS2",
+    "discNumber": 1,
+    "media": "Unknown",
+    "notes": "Candidate; verify physical copy, edition and disc count."
+  },
+  {
+    "sourceKey": "copy:321:1",
+    "kind": "Game",
+    "title": "Metal Gear Solid 2: Sons of Liberty",
+    "platform": "PS2",
+    "discNumber": 1,
+    "media": "Unknown",
+    "notes": "Candidate; verify physical copy, edition and disc count."
+  },
+  {
+    "sourceKey": "copy:322:1",
+    "kind": "Game",
+    "title": "Metal Gear Solid 3: Subsistence",
+    "platform": "PS2",
+    "discNumber": 1,
+    "media": "Unknown",
+    "notes": "Candidate; verify physical copy, edition and disc count."
+  },
+  {
+    "sourceKey": "copy:322:2",
+    "kind": "Game",
+    "title": "Metal Gear Solid 3: Subsistence",
+    "platform": "PS2",
+    "discNumber": 2,
+    "media": "Unknown",
+    "notes": "Candidate; verify physical copy, edition and disc count."
+  },
+  {
+    "sourceKey": "copy:247:1",
+    "kind": "Game",
+    "title": "Metal Saga",
+    "platform": "PS2",
+    "discNumber": 1,
+    "media": "Unknown",
+    "notes": "Candidate; verify physical copy, edition and disc count."
+  },
+  {
+    "sourceKey": "copy:248:1",
+    "kind": "Game",
+    "title": "Monster Rancher 3",
+    "platform": "PS2",
+    "discNumber": 1,
+    "media": "Unknown",
+    "notes": "Candidate; verify physical copy, edition and disc count."
+  },
+  {
+    "sourceKey": "copy:249:1",
+    "kind": "Game",
+    "title": "Monster Rancher 4",
+    "platform": "PS2",
+    "discNumber": 1,
+    "media": "Unknown",
+    "notes": "Candidate; verify physical copy, edition and disc count."
+  },
+  {
+    "sourceKey": "copy:250:1",
+    "kind": "Game",
+    "title": "Monster Rancher EVO",
+    "platform": "PS2",
+    "discNumber": 1,
+    "media": "Unknown",
+    "notes": "Candidate; verify physical copy, edition and disc count."
+  },
+  {
+    "sourceKey": "copy:251:1",
+    "kind": "Game",
+    "title": "MS Saga: A New Dawn",
+    "platform": "PS2",
+    "discNumber": 1,
+    "media": "Unknown",
+    "notes": "Candidate; verify physical copy, edition and disc count."
+  },
+  {
+    "sourceKey": "copy:252:1",
+    "kind": "Game",
+    "title": "Odin Sphere",
+    "platform": "PS2",
+    "discNumber": 1,
+    "media": "Unknown",
+    "notes": "Candidate; verify physical copy, edition and disc count."
+  },
+  {
+    "sourceKey": "copy:253:1",
+    "kind": "Game",
+    "title": "OKAGE: Shadow King",
+    "platform": "PS2",
+    "discNumber": 1,
+    "media": "Unknown",
+    "notes": "Candidate; verify physical copy, edition and disc count."
+  },
+  {
+    "sourceKey": "copy:254:1",
+    "kind": "Game",
+    "title": "Ōkami",
+    "platform": "PS2",
+    "discNumber": 1,
+    "media": "Unknown",
+    "notes": "Candidate; verify physical copy, edition and disc count."
+  },
+  {
+    "sourceKey": "copy:255:1",
+    "kind": "Game",
+    "title": "Oni",
+    "platform": "PS2",
+    "discNumber": 1,
+    "media": "Unknown",
+    "notes": "Candidate; verify physical copy, edition and disc count."
+  },
+  {
+    "sourceKey": "copy:323:1",
+    "kind": "Game",
+    "title": "Onimusha 2: Samurai's Destiny",
+    "platform": "PS2",
+    "discNumber": 1,
+    "media": "Unknown",
+    "notes": "Candidate; verify physical copy, edition and disc count."
+  },
+  {
+    "sourceKey": "copy:324:1",
+    "kind": "Game",
+    "title": "Onimusha 3: Demon Siege",
+    "platform": "PS2",
+    "discNumber": 1,
+    "media": "Unknown",
+    "notes": "Candidate; verify physical copy, edition and disc count."
+  },
+  {
+    "sourceKey": "copy:257:1",
+    "kind": "Game",
+    "title": "Onimusha: Dawn of Dreams",
+    "platform": "PS2",
+    "discNumber": 1,
+    "media": "Unknown",
+    "notes": "Candidate; verify physical copy, edition and disc count."
+  },
+  {
+    "sourceKey": "copy:257:2",
+    "kind": "Game",
+    "title": "Onimusha: Dawn of Dreams",
+    "platform": "PS2",
+    "discNumber": 2,
+    "media": "Unknown",
+    "notes": "Candidate; verify physical copy, edition and disc count."
+  },
+  {
+    "sourceKey": "copy:256:1",
+    "kind": "Game",
+    "title": "Onimusha: Warlords",
+    "platform": "PS2",
+    "discNumber": 1,
+    "media": "Unknown",
+    "notes": "Candidate; verify physical copy, edition and disc count."
+  },
+  {
+    "sourceKey": "copy:258:1",
+    "kind": "Game",
+    "title": "Orphen: Scion of Sorcery",
+    "platform": "PS2",
+    "discNumber": 1,
+    "media": "Unknown",
+    "notes": "Candidate; verify physical copy, edition and disc count."
+  },
+  {
+    "sourceKey": "copy:352:1",
+    "kind": "Game",
+    "title": "Phantasy Star Universe",
+    "platform": "PS2",
+    "discNumber": 1,
+    "media": "Unknown",
+    "notes": "Candidate; verify physical copy, edition and disc count."
+  },
+  {
+    "sourceKey": "copy:259:1",
+    "kind": "Game",
+    "title": "Phantom Brave",
+    "platform": "PS2",
+    "discNumber": 1,
+    "media": "Unknown",
+    "notes": "Candidate; verify physical copy, edition and disc count."
+  },
+  {
+    "sourceKey": "copy:260:1",
+    "kind": "Game",
+    "title": "Primal",
+    "platform": "PS2",
+    "discNumber": 1,
+    "media": "Unknown",
+    "notes": "Candidate; verify physical copy, edition and disc count."
+  },
+  {
+    "sourceKey": "copy:261:1",
+    "kind": "Game",
+    "title": "Prince of Persia: The Sands of Time",
+    "platform": "PS2",
+    "discNumber": 1,
+    "media": "Unknown",
+    "notes": "Candidate; verify physical copy, edition and disc count."
+  },
+  {
+    "sourceKey": "copy:262:1",
+    "kind": "Game",
+    "title": "Radiata Stories",
+    "platform": "PS2",
+    "discNumber": 1,
+    "media": "Unknown",
+    "notes": "Candidate; verify physical copy, edition and disc count."
+  },
+  {
+    "sourceKey": "copy:304:1",
+    "kind": "Game",
+    "title": "Red Star",
+    "platform": "PS2",
+    "discNumber": 1,
+    "media": "Unknown",
+    "notes": "Candidate; verify physical copy, edition and disc count."
+  },
+  {
+    "sourceKey": "copy:263:1",
+    "kind": "Game",
+    "title": "Resident Evil 4",
+    "platform": "PS2",
+    "discNumber": 1,
+    "media": "Unknown",
+    "notes": "Candidate; verify physical copy, edition and disc count."
+  },
+  {
+    "sourceKey": "copy:264:1",
+    "kind": "Game",
+    "title": "Resident Evil Code: Veronica X",
+    "platform": "PS2",
+    "discNumber": 1,
+    "media": "Unknown",
+    "notes": "Candidate; verify physical copy, edition and disc count."
+  },
+  {
+    "sourceKey": "copy:265:1",
+    "kind": "Game",
+    "title": "Ring of Red",
+    "platform": "PS2",
+    "discNumber": 1,
+    "media": "Unknown",
+    "notes": "Candidate; verify physical copy, edition and disc count."
+  },
+  {
+    "sourceKey": "copy:266:1",
+    "kind": "Game",
+    "title": "Rogue Galaxy",
+    "platform": "PS2",
+    "discNumber": 1,
+    "media": "Unknown",
+    "notes": "Candidate; verify physical copy, edition and disc count."
+  },
+  {
+    "sourceKey": "copy:267:1",
+    "kind": "Game",
+    "title": "Romancing SaGa",
+    "platform": "PS2",
+    "discNumber": 1,
+    "media": "Unknown",
+    "notes": "Candidate; verify physical copy, edition and disc count."
+  },
+  {
+    "sourceKey": "copy:11:1",
+    "kind": "Game",
+    "title": "Rule of Rose",
+    "platform": "PS2",
+    "discNumber": 1,
+    "media": "Unknown",
+    "notes": "Candidate; verify physical copy, edition and disc count."
+  },
+  {
+    "sourceKey": "copy:361:1",
+    "kind": "Game",
+    "title": "Samurai Western",
+    "platform": "PS2",
+    "discNumber": 1,
+    "media": "Unknown",
+    "notes": "Candidate; verify physical copy, edition and disc count."
+  },
+  {
+    "sourceKey": "copy:268:1",
+    "kind": "Game",
+    "title": "Second Sight",
+    "platform": "PS2",
+    "discNumber": 1,
+    "media": "Unknown",
+    "notes": "Candidate; verify physical copy, edition and disc count."
+  },
+  {
+    "sourceKey": "copy:269:1",
+    "kind": "Game",
+    "title": "Shadow Hearts",
+    "platform": "PS2",
+    "discNumber": 1,
+    "media": "Unknown",
+    "notes": "Candidate; verify physical copy, edition and disc count."
+  },
+  {
+    "sourceKey": "copy:270:1",
+    "kind": "Game",
+    "title": "Shadow Hearts: Covenant",
+    "platform": "PS2",
+    "discNumber": 1,
+    "media": "Unknown",
+    "notes": "Candidate; verify physical copy, edition and disc count."
+  },
+  {
+    "sourceKey": "copy:270:2",
+    "kind": "Game",
+    "title": "Shadow Hearts: Covenant",
+    "platform": "PS2",
+    "discNumber": 2,
+    "media": "Unknown",
+    "notes": "Candidate; verify physical copy, edition and disc count."
+  },
+  {
+    "sourceKey": "copy:271:1",
+    "kind": "Game",
+    "title": "Shadow Hearts: From the New World",
+    "platform": "PS2",
+    "discNumber": 1,
+    "media": "Unknown",
+    "notes": "Candidate; verify physical copy, edition and disc count."
+  },
+  {
+    "sourceKey": "copy:272:1",
+    "kind": "Game",
+    "title": "Shadow of Destiny",
+    "platform": "PS2",
+    "discNumber": 1,
+    "media": "Unknown",
+    "notes": "Candidate; verify physical copy, edition and disc count."
+  },
+  {
+    "sourceKey": "copy:273:1",
+    "kind": "Game",
+    "title": "Shadow of the Colossus",
+    "platform": "PS2",
+    "discNumber": 1,
+    "media": "Unknown",
+    "notes": "Candidate; verify physical copy, edition and disc count."
+  },
+  {
+    "sourceKey": "copy:339:1",
+    "kind": "Game",
+    "title": "Shin Megami Tensei III: Nocturne HD Remaster",
+    "platform": "PS2",
+    "discNumber": 1,
+    "media": "Unknown",
+    "notes": "Candidate; verify physical copy, edition and disc count."
+  },
+  {
+    "sourceKey": "copy:274:1",
+    "kind": "Game",
+    "title": "Shin Megami Tensei: Devil Summoner - Raidou Kuzunoha vs. the Soulless Army",
+    "platform": "PS2",
+    "discNumber": 1,
+    "media": "Unknown",
+    "notes": "Candidate; verify physical copy, edition and disc count."
+  },
+  {
+    "sourceKey": "copy:275:1",
+    "kind": "Game",
+    "title": "Shin Megami Tensei: Devil Summoner 2: Raidou Kuzunoha vs. King Abaddon",
+    "platform": "PS2",
+    "discNumber": 1,
+    "media": "Unknown",
+    "notes": "Candidate; verify physical copy, edition and disc count."
+  },
+  {
+    "sourceKey": "copy:276:1",
+    "kind": "Game",
+    "title": "Shin Megami Tensei: Digital Devil Saga",
+    "platform": "PS2",
+    "discNumber": 1,
+    "media": "Unknown",
+    "notes": "Candidate; verify physical copy, edition and disc count."
+  },
+  {
+    "sourceKey": "copy:277:1",
+    "kind": "Game",
+    "title": "Shin Megami Tensei: Digital Devil Saga 2",
+    "platform": "PS2",
+    "discNumber": 1,
+    "media": "Unknown",
+    "notes": "Candidate; verify physical copy, edition and disc count."
+  },
+  {
+    "sourceKey": "copy:279:1",
+    "kind": "Game",
+    "title": "Shin Megami Tensei: Persona 3 FES",
+    "platform": "PS2",
+    "discNumber": 1,
+    "media": "Unknown",
+    "notes": "Candidate; verify physical copy, edition and disc count."
+  },
+  {
+    "sourceKey": "copy:280:1",
+    "kind": "Game",
+    "title": "Shin Megami Tensei: Persona 4",
+    "platform": "PS2",
+    "discNumber": 1,
+    "media": "Unknown",
+    "notes": "Candidate; verify physical copy, edition and disc count."
+  },
+  {
+    "sourceKey": "copy:281:1",
+    "kind": "Game",
+    "title": "Shining Force EXA",
+    "platform": "PS2",
+    "discNumber": 1,
+    "media": "Unknown",
+    "notes": "Candidate; verify physical copy, edition and disc count."
+  },
+  {
+    "sourceKey": "copy:282:1",
+    "kind": "Game",
+    "title": "Shining Force Neo",
+    "platform": "PS2",
+    "discNumber": 1,
+    "media": "Unknown",
+    "notes": "Candidate; verify physical copy, edition and disc count."
+  },
+  {
+    "sourceKey": "copy:283:1",
+    "kind": "Game",
+    "title": "Silent Hill 2",
+    "platform": "PS2",
+    "discNumber": 1,
+    "media": "Unknown",
+    "notes": "Candidate; verify physical copy, edition and disc count."
+  },
+  {
+    "sourceKey": "copy:284:1",
+    "kind": "Game",
+    "title": "Silent Hill 3",
+    "platform": "PS2",
+    "discNumber": 1,
+    "media": "Unknown",
+    "notes": "Candidate; verify physical copy, edition and disc count."
+  },
+  {
+    "sourceKey": "copy:285:1",
+    "kind": "Game",
+    "title": "Silent Hill 4: The Room",
+    "platform": "PS2",
+    "discNumber": 1,
+    "media": "Unknown",
+    "notes": "Candidate; verify physical copy, edition and disc count."
+  },
+  {
+    "sourceKey": "copy:286:1",
+    "kind": "Game",
+    "title": "Silent Hill: Origins",
+    "platform": "PS2",
+    "discNumber": 1,
+    "media": "Unknown",
+    "notes": "Candidate; verify physical copy, edition and disc count."
+  },
+  {
+    "sourceKey": "copy:287:1",
+    "kind": "Game",
+    "title": "Silent Hill: Shattered Memories",
+    "platform": "PS2",
+    "discNumber": 1,
+    "media": "Unknown",
+    "notes": "Candidate; verify physical copy, edition and disc count."
+  },
+  {
+    "sourceKey": "copy:288:1",
+    "kind": "Game",
+    "title": "Siren",
+    "platform": "PS2",
+    "discNumber": 1,
+    "media": "Unknown",
+    "notes": "Candidate; verify physical copy, edition and disc count."
+  },
+  {
+    "sourceKey": "copy:289:1",
+    "kind": "Game",
+    "title": "Soul Nomad & the World Eaters",
+    "platform": "PS2",
+    "discNumber": 1,
+    "media": "Unknown",
+    "notes": "Candidate; verify physical copy, edition and disc count."
+  },
+  {
+    "sourceKey": "copy:290:1",
+    "kind": "Game",
+    "title": "Soul Reaver 2",
+    "platform": "PS2",
+    "discNumber": 1,
+    "media": "Unknown",
+    "notes": "Candidate; verify physical copy, edition and disc count."
+  },
+  {
+    "sourceKey": "copy:291:1",
+    "kind": "Game",
+    "title": "SoulCalibur II",
+    "platform": "PS2",
+    "discNumber": 1,
+    "media": "Unknown",
+    "notes": "Candidate; verify physical copy, edition and disc count."
+  },
+  {
+    "sourceKey": "copy:292:1",
+    "kind": "Game",
+    "title": "Star Ocean: Till the End of Time",
+    "platform": "PS2",
+    "discNumber": 1,
+    "media": "Unknown",
+    "notes": "Candidate; verify physical copy, edition and disc count."
+  },
+  {
+    "sourceKey": "copy:292:2",
+    "kind": "Game",
+    "title": "Star Ocean: Till the End of Time",
+    "platform": "PS2",
+    "discNumber": 2,
+    "media": "Unknown",
+    "notes": "Candidate; verify physical copy, edition and disc count."
+  },
+  {
+    "sourceKey": "copy:293:1",
+    "kind": "Game",
+    "title": "Stella Deus: The Gate of Eternity",
+    "platform": "PS2",
+    "discNumber": 1,
+    "media": "Unknown",
+    "notes": "Candidate; verify physical copy, edition and disc count."
+  },
+  {
+    "sourceKey": "copy:294:1",
+    "kind": "Game",
+    "title": "Suikoden III",
+    "platform": "PS2",
+    "discNumber": 1,
+    "media": "Unknown",
+    "notes": "Candidate; verify physical copy, edition and disc count."
+  },
+  {
+    "sourceKey": "copy:295:1",
+    "kind": "Game",
+    "title": "Suikoden IV",
+    "platform": "PS2",
+    "discNumber": 1,
+    "media": "Unknown",
+    "notes": "Candidate; verify physical copy, edition and disc count."
+  },
+  {
+    "sourceKey": "copy:296:1",
+    "kind": "Game",
+    "title": "Suikoden Tactics",
+    "platform": "PS2",
+    "discNumber": 1,
+    "media": "Unknown",
+    "notes": "Candidate; verify physical copy, edition and disc count."
+  },
+  {
+    "sourceKey": "copy:297:1",
+    "kind": "Game",
+    "title": "Suikoden V",
+    "platform": "PS2",
+    "discNumber": 1,
+    "media": "Unknown",
+    "notes": "Candidate; verify physical copy, edition and disc count."
+  },
+  {
+    "sourceKey": "copy:298:1",
+    "kind": "Game",
+    "title": "Super Bust-A-Move 2",
+    "platform": "PS2",
+    "discNumber": 1,
+    "media": "Unknown",
+    "notes": "Candidate; verify physical copy, edition and disc count."
+  },
+  {
+    "sourceKey": "copy:299:1",
+    "kind": "Game",
+    "title": "Super Monkey Ball Deluxe",
+    "platform": "PS2",
+    "discNumber": 1,
+    "media": "Unknown",
+    "notes": "Candidate; verify physical copy, edition and disc count."
+  },
+  {
+    "sourceKey": "copy:300:1",
+    "kind": "Game",
+    "title": "Tales of Legendia",
+    "platform": "PS2",
+    "discNumber": 1,
+    "media": "Unknown",
+    "notes": "Candidate; verify physical copy, edition and disc count."
+  },
+  {
+    "sourceKey": "copy:301:1",
+    "kind": "Game",
+    "title": "Tales of the Abyss",
+    "platform": "PS2",
+    "discNumber": 1,
+    "media": "Unknown",
+    "notes": "Candidate; verify physical copy, edition and disc count."
+  },
+  {
+    "sourceKey": "copy:302:1",
+    "kind": "Game",
+    "title": "Tenchu: Wrath of Heaven",
+    "platform": "PS2",
+    "discNumber": 1,
+    "media": "Unknown",
+    "notes": "Candidate; verify physical copy, edition and disc count."
+  },
+  {
+    "sourceKey": "copy:303:1",
+    "kind": "Game",
+    "title": "Tetris Worlds",
+    "platform": "PS2",
+    "discNumber": 1,
+    "media": "Unknown",
+    "notes": "Candidate; verify physical copy, edition and disc count."
+  },
+  {
+    "sourceKey": "copy:305:1",
+    "kind": "Game",
+    "title": "The Suffering",
+    "platform": "PS2",
+    "discNumber": 1,
+    "media": "Unknown",
+    "notes": "Candidate; verify physical copy, edition and disc count."
+  },
+  {
+    "sourceKey": "copy:306:1",
+    "kind": "Game",
+    "title": "The Suffering: Ties That Bind",
+    "platform": "PS2",
+    "discNumber": 1,
+    "media": "Unknown",
+    "notes": "Candidate; verify physical copy, edition and disc count."
+  },
+  {
+    "sourceKey": "copy:308:1",
+    "kind": "Game",
+    "title": "Tsugunai: Atonement",
+    "platform": "PS2",
+    "discNumber": 1,
+    "media": "Unknown",
+    "notes": "Candidate; verify physical copy, edition and disc count."
+  },
+  {
+    "sourceKey": "copy:309:1",
+    "kind": "Game",
+    "title": "Valkyrie Profile 2: Silmeria",
+    "platform": "PS2",
+    "discNumber": 1,
+    "media": "Unknown",
+    "notes": "Candidate; verify physical copy, edition and disc count."
+  },
+  {
+    "sourceKey": "copy:310:1",
+    "kind": "Game",
+    "title": "Viewtiful Joe",
+    "platform": "PS2",
+    "discNumber": 1,
+    "media": "Unknown",
+    "notes": "Candidate; verify physical copy, edition and disc count."
+  },
+  {
+    "sourceKey": "copy:311:1",
+    "kind": "Game",
+    "title": "Wild Arms 3",
+    "platform": "PS2",
+    "discNumber": 1,
+    "media": "Unknown",
+    "notes": "Candidate; verify physical copy, edition and disc count."
+  },
+  {
+    "sourceKey": "copy:307:1",
+    "kind": "Game",
+    "title": "X-Files: Resist or Serve",
+    "platform": "PS2",
+    "discNumber": 1,
+    "media": "Unknown",
+    "notes": "Candidate; verify physical copy, edition and disc count."
+  },
+  {
+    "sourceKey": "copy:312:1",
+    "kind": "Game",
+    "title": "Xenosaga Episode I: Der Wille zur Macht",
+    "platform": "PS2",
+    "discNumber": 1,
+    "media": "Unknown",
+    "notes": "Candidate; verify physical copy, edition and disc count."
+  },
+  {
+    "sourceKey": "copy:313:1",
+    "kind": "Game",
+    "title": "Xenosaga Episode II: Jenseits von Gut und Böse",
+    "platform": "PS2",
+    "discNumber": 1,
+    "media": "Unknown",
+    "notes": "Candidate; verify physical copy, edition and disc count."
+  },
+  {
+    "sourceKey": "copy:314:1",
+    "kind": "Game",
+    "title": "Xenosaga Episode III: Also Sprach Zarathustra",
+    "platform": "PS2",
+    "discNumber": 1,
+    "media": "Unknown",
+    "notes": "Candidate; verify physical copy, edition and disc count."
+  },
+  {
+    "sourceKey": "copy:315:1",
+    "kind": "Game",
+    "title": "Yakuza",
+    "platform": "PS2",
+    "discNumber": 1,
+    "media": "Unknown",
+    "notes": "Candidate; verify physical copy, edition and disc count."
+  },
+  {
+    "sourceKey": "copy:316:1",
+    "kind": "Game",
+    "title": "Yakuza 2",
+    "platform": "PS2",
+    "discNumber": 1,
+    "media": "Unknown",
+    "notes": "Candidate; verify physical copy, edition and disc count."
+  },
+  {
+    "sourceKey": "copy:317:1",
+    "kind": "Game",
+    "title": "Zone of the Enders",
+    "platform": "PS2",
+    "discNumber": 1,
+    "media": "Unknown",
+    "notes": "Candidate; verify physical copy, edition and disc count."
+  },
+  {
+    "sourceKey": "copy:318:1",
+    "kind": "Game",
+    "title": "Zone of the Enders: The 2nd Runner",
+    "platform": "PS2",
+    "discNumber": 1,
+    "media": "Unknown",
+    "notes": "Candidate; verify physical copy, edition and disc count."
+  },
+  {
+    "sourceKey": "copy:341:1",
+    "kind": "Game",
+    "title": "Persona 5:Royal",
+    "platform": "PS3",
+    "discNumber": 1,
+    "media": "Blu-ray",
+    "notes": "Candidate; verify physical copy, edition and disc count."
+  },
+  {
+    "sourceKey": "copy:24:1",
+    "kind": "Game",
+    "title": "13 Sentinels: Aegis Rim",
+    "platform": "PS4",
+    "discNumber": 1,
+    "media": "Blu-ray",
+    "notes": "Candidate; verify physical copy, edition and disc count."
+  },
+  {
+    "sourceKey": "copy:25:1",
+    "kind": "Game",
+    "title": "Ai Somnium files - nirvanA",
+    "platform": "PS4",
+    "discNumber": 1,
+    "media": "Blu-ray",
+    "notes": "Candidate; verify physical copy, edition and disc count."
+  },
+  {
+    "sourceKey": "copy:6:1",
+    "kind": "Game",
+    "title": "Bayonetta",
+    "platform": "PS4",
+    "discNumber": 1,
+    "media": "Blu-ray",
+    "notes": "Candidate; verify physical copy, edition and disc count."
+  },
+  {
+    "sourceKey": "copy:50:1",
+    "kind": "Game",
+    "title": "Bloodborne",
+    "platform": "PS4",
+    "discNumber": 1,
+    "media": "Blu-ray",
+    "notes": "Candidate; verify physical copy, edition and disc count."
+  },
+  {
+    "sourceKey": "copy:51:1",
+    "kind": "Game",
+    "title": "Dark Souls",
+    "platform": "PS4",
+    "discNumber": 1,
+    "media": "Blu-ray",
+    "notes": "Candidate; verify physical copy, edition and disc count."
+  },
+  {
+    "sourceKey": "copy:319:1",
+    "kind": "Game",
+    "title": "Dark Souls II",
+    "platform": "PS4",
+    "discNumber": 1,
+    "media": "Blu-ray",
+    "notes": "Candidate; verify physical copy, edition and disc count."
+  },
+  {
+    "sourceKey": "copy:320:1",
+    "kind": "Game",
+    "title": "Dark Souls III",
+    "platform": "PS4",
+    "discNumber": 1,
+    "media": "Blu-ray",
+    "notes": "Candidate; verify physical copy, edition and disc count."
+  },
+  {
+    "sourceKey": "copy:328:1",
+    "kind": "Game",
+    "title": "Digimon Story Cyber Sleuth",
+    "platform": "PS4",
+    "discNumber": 1,
+    "media": "Blu-ray",
+    "notes": "Candidate; verify physical copy, edition and disc count."
+  },
+  {
+    "sourceKey": "copy:326:1",
+    "kind": "Game",
+    "title": "Digimon Story: Cyber Sleuth - Hacker's Memory",
+    "platform": "PS4",
+    "discNumber": 1,
+    "media": "Blu-ray",
+    "notes": "Candidate; verify physical copy, edition and disc count."
+  },
+  {
+    "sourceKey": "copy:48:1",
+    "kind": "Game",
+    "title": "Digimon Survive",
+    "platform": "PS4",
+    "discNumber": 1,
+    "media": "Blu-ray",
+    "notes": "Candidate; verify physical copy, edition and disc count."
+  },
+  {
+    "sourceKey": "copy:29:1",
+    "kind": "Game",
+    "title": "Digimon World Next Order",
+    "platform": "PS4",
+    "discNumber": 1,
+    "media": "Blu-ray",
+    "notes": "Candidate; verify physical copy, edition and disc count."
+  },
+  {
+    "sourceKey": "copy:53:1",
+    "kind": "Game",
+    "title": "Final Fantasy Type-0 HD",
+    "platform": "PS4",
+    "discNumber": 1,
+    "media": "Blu-ray",
+    "notes": "Candidate; verify physical copy, edition and disc count."
+  },
+  {
+    "sourceKey": "copy:30:1",
+    "kind": "Game",
+    "title": "Final Fantasy XV",
+    "platform": "PS4",
+    "discNumber": 1,
+    "media": "Blu-ray",
+    "notes": "Candidate; verify physical copy, edition and disc count."
+  },
+  {
+    "sourceKey": "copy:330:1",
+    "kind": "Game",
+    "title": "Inscryption",
+    "platform": "PS4",
+    "discNumber": 1,
+    "media": "Blu-ray",
+    "notes": "Candidate; verify physical copy, edition and disc count."
+  },
+  {
+    "sourceKey": "copy:23:1",
+    "kind": "Game",
+    "title": "Labyrinth of Galleria: The Moon Society",
+    "platform": "PS4",
+    "discNumber": 1,
+    "media": "Blu-ray",
+    "notes": "Candidate; verify physical copy, edition and disc count."
+  },
+  {
+    "sourceKey": "copy:56:1",
+    "kind": "Game",
+    "title": "Labyrinth of Refrain: Coven of Dusk",
+    "platform": "PS4",
+    "discNumber": 1,
+    "media": "Blu-ray",
+    "notes": "Candidate; verify physical copy, edition and disc count."
+  },
+  {
+    "sourceKey": "copy:34:1",
+    "kind": "Game",
+    "title": "Neo The World Ends With You",
+    "platform": "PS4",
+    "discNumber": 1,
+    "media": "Blu-ray",
+    "notes": "Candidate; verify physical copy, edition and disc count."
+  },
+  {
+    "sourceKey": "copy:58:1",
+    "kind": "Game",
+    "title": "NieR: Automata",
+    "platform": "PS4",
+    "discNumber": 1,
+    "media": "Blu-ray",
+    "notes": "Candidate; verify physical copy, edition and disc count."
+  },
+  {
+    "sourceKey": "copy:59:1",
+    "kind": "Game",
+    "title": "Raging Loop",
+    "platform": "PS4",
+    "discNumber": 1,
+    "media": "Blu-ray",
+    "notes": "Candidate; verify physical copy, edition and disc count."
+  },
+  {
+    "sourceKey": "copy:60:1",
+    "kind": "Game",
+    "title": "Sekiro: Shadows Die Twice",
+    "platform": "PS4",
+    "discNumber": 1,
+    "media": "Blu-ray",
+    "notes": "Candidate; verify physical copy, edition and disc count."
+  },
+  {
+    "sourceKey": "copy:61:1",
+    "kind": "Game",
+    "title": "Shin Megami Tensei III: Nocturne HD Remaster",
+    "platform": "PS4",
+    "discNumber": 1,
+    "media": "Blu-ray",
+    "notes": "Candidate; verify physical copy, edition and disc count."
+  },
+  {
+    "sourceKey": "copy:329:1",
+    "kind": "Game",
+    "title": "Until Dawn",
+    "platform": "PS4",
+    "discNumber": 1,
+    "media": "Blu-ray",
+    "notes": "Candidate; verify physical copy, edition and disc count."
+  },
+  {
+    "sourceKey": "copy:327:1",
+    "kind": "Game",
+    "title": "Vanquish",
+    "platform": "PS4",
+    "discNumber": 1,
+    "media": "Blu-ray",
+    "notes": "Candidate; verify physical copy, edition and disc count."
+  },
+  {
+    "sourceKey": "copy:359:1",
+    "kind": "Game",
+    "title": "Anomalith",
+    "platform": "PS5",
+    "discNumber": 1,
+    "media": "Blu-ray",
+    "notes": "Candidate; verify physical copy, edition and disc count."
+  },
+  {
+    "sourceKey": "copy:127:1",
+    "kind": "Game",
+    "title": "Armored Core VI: Fires of Rubicon",
+    "platform": "PS5",
+    "discNumber": 1,
+    "media": "Blu-ray",
+    "notes": "Candidate; verify physical copy, edition and disc count."
+  },
+  {
+    "sourceKey": "copy:7:1",
+    "kind": "Game",
+    "title": "Crisis Core: Final Fantasy VII Reunion",
+    "platform": "PS5",
+    "discNumber": 1,
+    "media": "Blu-ray",
+    "notes": "Candidate; verify physical copy, edition and disc count."
+  },
+  {
+    "sourceKey": "copy:47:1",
+    "kind": "Game",
+    "title": "Death Match Love Comedy",
+    "platform": "PS5",
+    "discNumber": 1,
+    "media": "Blu-ray",
+    "notes": "Candidate; verify physical copy, edition and disc count."
+  },
+  {
+    "sourceKey": "copy:129:1",
+    "kind": "Game",
+    "title": "Demon's Souls",
+    "platform": "PS5",
+    "discNumber": 1,
+    "media": "Blu-ray",
+    "notes": "Candidate; verify physical copy, edition and disc count."
+  },
+  {
+    "sourceKey": "copy:28:1",
+    "kind": "Game",
+    "title": "Digimon Story Time Stranger",
+    "platform": "PS5",
+    "discNumber": 1,
+    "media": "Blu-ray",
+    "notes": "Candidate; verify physical copy, edition and disc count."
+  },
+  {
+    "sourceKey": "copy:356:1",
+    "kind": "Game",
+    "title": "Dragon Quest Monsters: The Withered World",
+    "platform": "PS5",
+    "discNumber": 1,
+    "media": "Blu-ray",
+    "notes": "Candidate; verify physical copy, edition and disc count."
+  },
+  {
+    "sourceKey": "copy:130:1",
+    "kind": "Game",
+    "title": "Elden Ring",
+    "platform": "PS5",
+    "discNumber": 1,
+    "media": "Blu-ray",
+    "notes": "Candidate; verify physical copy, edition and disc count."
+  },
+  {
+    "sourceKey": "copy:31:1",
+    "kind": "Game",
+    "title": "Final Fantasy XVI",
+    "platform": "PS5",
+    "discNumber": 1,
+    "media": "Blu-ray",
+    "notes": "Candidate; verify physical copy, edition and disc count."
+  },
+  {
+    "sourceKey": "copy:32:1",
+    "kind": "Game",
+    "title": "Legend of Heroes: Trails of Cold Steel",
+    "platform": "PS5",
+    "discNumber": 1,
+    "media": "Blu-ray",
+    "notes": "Candidate; verify physical copy, edition and disc count."
+  },
+  {
+    "sourceKey": "copy:33:1",
+    "kind": "Game",
+    "title": "Metal Gear Solid V: The Phantom Pain",
+    "platform": "PS5",
+    "discNumber": 1,
+    "media": "Blu-ray",
+    "notes": "Candidate; verify physical copy, edition and disc count."
+  },
+  {
+    "sourceKey": "copy:5:1",
+    "kind": "Game",
+    "title": "Metaphor: Refantazio",
+    "platform": "PS5",
+    "discNumber": 1,
+    "media": "Blu-ray",
+    "notes": "Candidate; verify physical copy, edition and disc count."
+  },
+  {
+    "sourceKey": "copy:35:1",
+    "kind": "Game",
+    "title": "Persona 5:Royal",
+    "platform": "PS5",
+    "discNumber": 1,
+    "media": "Blu-ray",
+    "notes": "Candidate; verify physical copy, edition and disc count."
+  },
+  {
+    "sourceKey": "copy:325:1",
+    "kind": "Game",
+    "title": "Pragmata",
+    "platform": "PS5",
+    "discNumber": 1,
+    "media": "Blu-ray",
+    "notes": "Candidate; verify physical copy, edition and disc count."
+  },
+  {
+    "sourceKey": "copy:36:1",
+    "kind": "Game",
+    "title": "Rise of Ronin",
+    "platform": "PS5",
+    "discNumber": 1,
+    "media": "Blu-ray",
+    "notes": "Candidate; verify physical copy, edition and disc count."
+  },
+  {
+    "sourceKey": "copy:37:1",
+    "kind": "Game",
+    "title": "Romancing SaGa 2: Revenge of the Seven",
+    "platform": "PS5",
+    "discNumber": 1,
+    "media": "Blu-ray",
+    "notes": "Candidate; verify physical copy, edition and disc count."
+  },
+  {
+    "sourceKey": "copy:38:1",
+    "kind": "Game",
+    "title": "SaGa Emerald Beyond",
+    "platform": "PS5",
+    "discNumber": 1,
+    "media": "Blu-ray",
+    "notes": "Candidate; verify physical copy, edition and disc count."
+  },
+  {
+    "sourceKey": "copy:40:1",
+    "kind": "Game",
+    "title": "Shin Megami Tensei V: Vengeance",
+    "platform": "PS5",
+    "discNumber": 1,
+    "media": "Blu-ray",
+    "notes": "Candidate; verify physical copy, edition and disc count."
+  },
+  {
+    "sourceKey": "copy:136:1",
+    "kind": "Game",
+    "title": "Soul Hackers 2",
+    "platform": "PS5",
+    "discNumber": 1,
+    "media": "Blu-ray",
+    "notes": "Candidate; verify physical copy, edition and disc count."
+  },
+  {
+    "sourceKey": "copy:41:1",
+    "kind": "Game",
+    "title": "Stellar Blade",
+    "platform": "PS5",
+    "discNumber": 1,
+    "media": "Blu-ray",
+    "notes": "Candidate; verify physical copy, edition and disc count."
+  },
+  {
+    "sourceKey": "copy:42:1",
+    "kind": "Game",
+    "title": "Stranger of Paradise: Final Fantasy Origin",
+    "platform": "PS5",
+    "discNumber": 1,
+    "media": "Blu-ray",
+    "notes": "Candidate; verify physical copy, edition and disc count."
+  },
+  {
+    "sourceKey": "copy:43:1",
+    "kind": "Game",
+    "title": "Tactics Ogre: Reborn",
+    "platform": "PS5",
+    "discNumber": 1,
+    "media": "Blu-ray",
+    "notes": "Candidate; verify physical copy, edition and disc count."
+  },
+  {
+    "sourceKey": "copy:44:1",
+    "kind": "Game",
+    "title": "Tales of Arise",
+    "platform": "PS5",
+    "discNumber": 1,
+    "media": "Blu-ray",
+    "notes": "Candidate; verify physical copy, edition and disc count."
+  },
+  {
+    "sourceKey": "copy:45:1",
+    "kind": "Game",
+    "title": "Unicorn Overlord",
+    "platform": "PS5",
+    "discNumber": 1,
+    "media": "Blu-ray",
+    "notes": "Candidate; verify physical copy, edition and disc count."
+  },
+  {
+    "sourceKey": "copy:46:1",
+    "kind": "Game",
+    "title": "Visions of Mana",
+    "platform": "PS5",
+    "discNumber": 1,
+    "media": "Blu-ray",
+    "notes": "Candidate; verify physical copy, edition and disc count."
+  },
+  {
+    "sourceKey": "copy:353:1",
+    "kind": "Game",
+    "title": "Wuchang Fallen Feathers",
+    "platform": "PS5",
+    "discNumber": 1,
+    "media": "Blu-ray",
+    "notes": "Candidate; verify physical copy, edition and disc count."
+  },
+  {
+    "sourceKey": "copy:26:1",
+    "kind": "Game",
+    "title": "Yakuza Like a Dragon",
+    "platform": "PS5",
+    "discNumber": 1,
+    "media": "Blu-ray",
+    "notes": "Candidate; verify physical copy, edition and disc count."
+  },
+  {
+    "sourceKey": "copy:92:1",
+    "kind": "Game",
+    "title": "Baroque",
+    "platform": "Wii",
+    "discNumber": 1,
+    "media": "DVD",
+    "notes": "Candidate; verify physical copy, edition and disc count."
+  },
+  {
+    "sourceKey": "copy:93:1",
+    "kind": "Game",
+    "title": "Battalion Wars 2",
+    "platform": "Wii",
+    "discNumber": 1,
+    "media": "DVD",
+    "notes": "Candidate; verify physical copy, edition and disc count."
+  },
+  {
+    "sourceKey": "copy:94:1",
+    "kind": "Game",
+    "title": "Epic Mickey",
+    "platform": "Wii",
+    "discNumber": 1,
+    "media": "DVD",
+    "notes": "Candidate; verify physical copy, edition and disc count."
+  },
+  {
+    "sourceKey": "copy:95:1",
+    "kind": "Game",
+    "title": "Kirby's Dream Collection: Special Edition",
+    "platform": "Wii",
+    "discNumber": 1,
+    "media": "DVD",
+    "notes": "Candidate; verify physical copy, edition and disc count."
+  },
+  {
+    "sourceKey": "copy:96:1",
+    "kind": "Game",
+    "title": "Metroid: Other M",
+    "platform": "Wii",
+    "discNumber": 1,
+    "media": "DVD",
+    "notes": "Candidate; verify physical copy, edition and disc count."
+  },
+  {
+    "sourceKey": "copy:97:1",
+    "kind": "Game",
+    "title": "Pokémon: Battle Revolution",
+    "platform": "Wii",
+    "discNumber": 1,
+    "media": "DVD",
+    "notes": "Candidate; verify physical copy, edition and disc count."
+  },
+  {
+    "sourceKey": "copy:338:1",
+    "kind": "Game",
+    "title": "Resident Evil",
+    "platform": "Wii",
+    "discNumber": 1,
+    "media": "DVD",
+    "notes": "Candidate; verify physical copy, edition and disc count."
+  },
+  {
+    "sourceKey": "copy:99:1",
+    "kind": "Game",
+    "title": "Sin & Punishment: Star Successor",
+    "platform": "Wii",
+    "discNumber": 1,
+    "media": "DVD",
+    "notes": "Candidate; verify physical copy, edition and disc count."
+  },
+  {
+    "sourceKey": "copy:100:1",
+    "kind": "Game",
+    "title": "Sonic Colors",
+    "platform": "Wii",
+    "discNumber": 1,
+    "media": "DVD",
+    "notes": "Candidate; verify physical copy, edition and disc count."
+  },
+  {
+    "sourceKey": "copy:101:1",
+    "kind": "Game",
+    "title": "Super Paper Mario",
+    "platform": "Wii",
+    "discNumber": 1,
+    "media": "DVD",
+    "notes": "Candidate; verify physical copy, edition and disc count."
+  },
+  {
+    "sourceKey": "copy:102:1",
+    "kind": "Game",
+    "title": "Super Smash Bros. Brawl",
+    "platform": "Wii",
+    "discNumber": 1,
+    "media": "DVD",
+    "notes": "Candidate; verify physical copy, edition and disc count."
+  },
+  {
+    "sourceKey": "copy:355:1",
+    "kind": "Game",
+    "title": "The Last Story",
+    "platform": "Wii",
+    "discNumber": 1,
+    "media": "DVD",
+    "notes": "Candidate; verify physical copy, edition and disc count."
+  }
+]
